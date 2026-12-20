@@ -130,3 +130,12 @@ ul.plain li:last-child{border-bottom:0}
 
 footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;margin-top:24px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pubyear h3{font:600 1.3rem 'Source Serif 4',Georgia,serif;margin:28px 0 4px;color:var(--accent)}
+.pubyear ol{list-style:none;margin:0;padding:0}
+.pubyear li{padding:13px 0;border-bottom:1px solid var(--line)}
+.pubyear li:last-child{border-bottom:0}
+.pubyear .t{font-weight:500}
+.pubyear .a{font-size:.9rem;margin-top:2px}
+.pubyear .a strong{color:var(--text)}
+.pubyear .j{color:var(--muted);font-size:.88rem}
+.ptype{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:999px;vertical-align:2px;margin-left:4px}
