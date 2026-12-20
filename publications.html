@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Andrea Pozzer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Andrea Pozzer</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Menu">Menu</button>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="cv.html">Curriculum</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="publications.html">Publications</a></li>
+  </ul></nav>
+</div></header>
+
+<main>
+<div class="page-head"><div class="wrap">
+  <h1>Publications</h1>
+  <p>This list loads automatically from my <a href="https://orcid.org/0000-0003-2440-6104">ORCID record</a>.
+    For citation metrics, see <a href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="pubbar">
+    <input id="q" type="search" placeholder="Filter by title, journal or year…" aria-label="Filter publications">
+    <span id="count" class="muted"></span>
+  </div>
+  <ul id="pubs"><li class="msg muted">Loading publications…</li></ul>
+  <button id="pubmore" class="btn" style="margin-top:18px" hidden>Show all</button>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span class="js-year"></span> Andrea Pozzer</span><span>Max Planck Institute for Chemistry, Mainz</span></div></footer>
+<script src="assets/site.js"></script>
+<script>
+// Publications from the ORCID public API
+(function(){
+  var ORCID='0000-0003-2440-6104', SHOW=30, all=[], expanded=false;
+  var list=document.getElementById('pubs'), q=document.getElementById('q'),
+      more=document.getElementById('pubmore'), count=document.getElementById('count');
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(){
+    var term=q.value.trim().toLowerCase();
+    var items=all.filter(function(p){return !term||(p.title+' '+p.journal+' '+p.year).toLowerCase().indexOf(term)>-1});
+    var shown=(expanded||term)?items:items.slice(0,SHOW);
+    list.innerHTML=shown.map(function(p){
+      var t=p.url?'<a href="'+esc(p.url)+'">'+esc(p.title)+'</a>':esc(p.title);
+      return '<li><span class="y">'+esc(p.year)+'</span><div><div class="t">'+t+'</div>'+(p.journal?'<div class="j">'+esc(p.journal)+'</div>':'')+'</div></li>';
+    }).join('')||'<li class="msg muted">No matches.</li>';
+    count.textContent=items.length+' publications';
+    more.hidden=expanded||!!term||items.length<=SHOW;
+  }
+  more.onclick=function(){expanded=true;render()};
+  q.oninput=render;
+  fetch('https://pub.orcid.org/v3.0/'+ORCID+'/works',{headers:{Accept:'application/json'}})
+    .then(function(r){if(!r.ok)throw r;return r.json()})
+    .then(function(d){
+      var seen={};
+      all=(d.group||[]).map(function(g){
+        var s=g['work-summary'][0], doi=null;
+        (g['external-ids']&&g['external-ids']['external-id']||[]).forEach(function(e){if(e['external-id-type']==='doi')doi=e['external-id-value']});
+        return {title:s.title&&s.title.title&&s.title.title.value,
+                journal:s['journal-title']&&s['journal-title'].value,
+                year:s['publication-date']&&s['publication-date'].year&&s['publication-date'].year.value||'',
+                url:doi?'https://doi.org/'+doi:(s.url&&s.url.value)};
+      }).filter(function(p){
+        if(!p.title)return false;
+        var k=p.title.toLowerCase().replace(/\W/g,'');
+        if(seen[k])return false; seen[k]=1; return true;
+      }).sort(function(a,b){return (b.year||0)-(a.year||0)});
+      render();
+    })
+    .catch(function(){
+      list.innerHTML='<li class="msg muted">The publication list could not be loaded. See <a href="https://orcid.org/'+ORCID+'">ORCID</a> or <a href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>.</li>';
+    });
+})();
+</script>
+</body>
+</html>

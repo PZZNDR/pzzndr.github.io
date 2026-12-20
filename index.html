@@ -3,309 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andrea Pozzer — Atmospheric Chemistry Modelling</title>
-<meta name="description" content="Andrea Pozzer, Group Leader at the Max Planck Institute for Chemistry, Mainz. Global atmospheric chemistry modelling, air pollution, climate and health.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Andrea Pozzer</title>
+<meta name="description" content="Andrea Pozzer, Group Leader at the Max Planck Institute for Chemistry, Mainz. Atmospheric chemistry modelling, air pollution, climate and health.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#fbfbfa; --surface:#ffffff; --text:#1c2430; --muted:#5b6675; --line:#e5e8ec;
-  --accent:#0b6e8a; --accent-soft:#e3f1f5; --max:1080px;
-}
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#0f141a; --surface:#161d25; --text:#e6ebf0; --muted:#9aa6b4; --line:#26303b;
-         --accent:#5cc3df; --accent-soft:#13303a; }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-
-/* nav */
-header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.brand{font-weight:700;color:var(--text);letter-spacing:-.01em}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.93rem}
-nav a{color:var(--muted)} nav a:hover{color:var(--text);text-decoration:none}
-@media (max-width:760px){ nav ul{display:none} }
-
-/* hero */
-.hero{padding:80px 0 56px}
-.hero .wrap{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:center}
-.avatar{width:180px;height:180px;border-radius:50%;object-fit:cover;background:var(--accent-soft);border:1px solid var(--line);display:grid;place-items:center;font:600 3.4rem 'Source Serif 4',serif;color:var(--accent)}
-h1{font:600 clamp(2.2rem,5vw,3.2rem)/1.1 'Source Serif 4',Georgia,serif;margin:0 0 10px;letter-spacing:-.02em}
-.role{font-size:1.15rem;color:var(--muted);margin:0 0 18px}
-.role strong{color:var(--text);font-weight:600}
-.lead{max-width:60ch;margin:0 0 24px}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font-size:.9rem;font-weight:500}
-.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-@media (prefers-color-scheme: dark){ .btn.primary{color:#0f141a} }
-@media (max-width:760px){ .hero{padding:48px 0 32px} .hero .wrap{grid-template-columns:1fr;gap:24px} .avatar{width:120px;height:120px;font-size:2.4rem} }
-
-/* sections */
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font:600 1.75rem/1.2 'Source Serif 4',Georgia,serif;margin:0 0 28px;letter-spacing:-.01em}
-h3{font-size:1.05rem;margin:0 0 6px}
-.muted{color:var(--muted)}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card p{margin:0;color:var(--muted);font-size:.95rem}
-.tag{display:inline-block;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:999px;margin-bottom:10px}
-.card .more{display:inline-block;margin-top:12px;font-size:.9rem;font-weight:500}
-
-/* timeline */
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-@media (max-width:760px){ .cols{grid-template-columns:1fr;gap:32px} }
-.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
-.tl li{position:relative;padding:0 0 22px 22px}
-.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
-.tl .when{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.tl .what{font-weight:600}
-.tl .where{color:var(--muted);font-size:.95rem}
-ul.plain{list-style:none;padding:0;margin:0}
-ul.plain li{padding:10px 0;border-bottom:1px solid var(--line)}
-ul.plain li:last-child{border-bottom:0}
-.yr{display:inline-block;min-width:92px;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.9rem}
-
-/* publications */
-.pubbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:18px}
-.pubbar input{flex:1;min-width:220px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
-#pubs{list-style:none;margin:0;padding:0}
-#pubs li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:12px}
-#pubs .y{color:var(--muted);font-variant-numeric:tabular-nums}
-#pubs .t{font-weight:500}
-#pubs .j{color:var(--muted);font-size:.9rem;font-style:italic}
-#pubmore{margin-top:18px}
-
-footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-</style>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Andrea Pozzer</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Menu">Menu</button>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="cv.html">Curriculum</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="publications.html">Publications</a></li>
+  </ul></nav>
+</div></header>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Andrea Pozzer</a>
-    <nav><ul>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#cv">CV</a></li>
-      <li><a href="#teaching">Teaching</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul></nav>
-  </div>
-</header>
-
-<main id="top">
-<div class="hero">
-  <div class="wrap">
-    <!-- To use a photo: add photo.jpg to this folder and replace the div below with
-         <img class="avatar" src="photo.jpg" alt="Andrea Pozzer"> -->
-    <div class="avatar" aria-hidden="true">AP</div>
-    <div>
-      <h1>Andrea Pozzer</h1>
-      <p class="role"><strong>Group Leader</strong>, Atmospheric Chemistry Department<br>
-        Max Planck Institute for Chemistry, Mainz &middot; Adjunct Associate Professor, The Cyprus Institute</p>
-      <p class="lead">I study the chemical composition of the atmosphere with global and regional numerical models,
-        and how it affects climate, air quality and human health.</p>
-      <div class="links">
-        <a class="btn primary" href="#publications">Publications</a>
-        <a class="btn" href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>
-        <a class="btn" href="https://orcid.org/0000-0003-2440-6104">ORCID</a>
-        <a class="btn" href="https://www.scopus.com/authid/detail.uri?authorId=57217569635">Scopus</a>
-        <a class="btn" href="https://www.mpic.de/4493135/andrea-pozzer">MPIC profile</a>
-      </div>
+<main>
+<div class="hero"><div class="wrap">
+  <div class="portrait"><img src="images/andrea.jpg" alt="Portrait of Andrea Pozzer"></div>
+  <div>
+    <h1>Andrea Pozzer</h1>
+    <p class="role"><strong>Group Leader</strong>, Atmospheric Chemistry Department<br>
+      Max Planck Institute for Chemistry, Mainz<br>
+      Adjunct Associate Professor, The Cyprus Institute</p>
+    <p class="lead">I study the chemical composition of the atmosphere with global and regional numerical models,
+      and how it affects climate, air quality and human health.</p>
+    <ul class="contact-list">
+      <li><span class="k">Email</span><a class="js-mail" href="#">andrea.pozzer [at] mpic.de</a></li>
+      <li><span class="k">Phone</span><a href="tel:+4961313054600">+49 6131 305 4600</a></li>
+      <li><span class="k">Address</span><span>Max Planck Institute for Chemistry, Hahn-Meitner-Weg 1, 55128 Mainz, Germany · Office A.3.05</span></li>
+    </ul>
+    <div class="links">
+      <a class="btn" href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>
+      <a class="btn" href="https://orcid.org/0000-0003-2440-6104">ORCID</a>
+      <a class="btn" href="https://www.scopus.com/authid/detail.uri?authorId=57217569635">Scopus</a>
+      <a class="btn" href="https://www.webofscience.com/wos/author/record/L-4872-2013">Web of Science</a>
+      <a class="btn" href="https://www.mpic.de/4493135/andrea-pozzer">MPIC profile</a>
     </div>
   </div>
-</div>
+</div></div>
 
-<section id="research">
-  <div class="wrap">
-    <h2>Research</h2>
-    <div class="grid">
-      <div class="card"><span class="tag">Modelling</span><h3>Global chemistry–climate modelling</h3>
-        <p>Development and application of the EMAC model and the MESSy framework to simulate gases and aerosols from the surface to the middle atmosphere.</p></div>
-      <div class="card"><span class="tag">Health</span><h3>Air pollution &amp; health</h3>
-        <p>Quantifying exposure to fine particulate matter and ozone and the resulting burden of disease worldwide.</p></div>
-      <div class="card"><span class="tag">Climate</span><h3>Methane &amp; short-lived climate forcers</h3>
-        <p>Sources, sinks and radiative effects of methane and other non-CO₂ forcers, and their role in climate mitigation scenarios.</p></div>
-      <div class="card"><span class="tag">AI</span><h3>Machine learning for atmospheric chemistry</h3>
-        <p>Emulating chemical kinetics with neural networks to make chemistry–climate simulations faster.</p></div>
-    </div>
-
-    <h3 style="margin-top:40px">Models</h3>
-    <div class="grid" style="margin-top:14px">
-      <div class="card"><h3>EMAC</h3><p>ECHAM/MESSy Atmospheric Chemistry: a global chemistry–climate model coupling ECHAM5 with the Modular Earth Submodel System.</p>
-        <a class="more" href="https://www.messy-interface.org">messy-interface.org →</a></div>
-      <div class="card"><h3>WRF-Chem</h3><p>The Weather Research and Forecasting model coupled with chemistry, used for regional studies.</p>
-        <a class="more" href="https://ruc.noaa.gov/wrf/wrf-chem/">WRF-Chem →</a></div>
-      <div class="card"><h3>CAABA/MECCA</h3><p>Box model with comprehensive chemical mechanisms for the troposphere and stratosphere.</p>
-        <a class="more" href="http://www.mecca.messy-interface.org">MECCA →</a></div>
-    </div>
+<section><div class="wrap">
+  <div class="tiles">
+    <a class="tile" href="cv.html"><div class="img"><img src="images/tile-cv.jpg" alt="Curriculum picture"></div>
+      <div class="body"><h3>Curriculum</h3><p>Positions, education and habilitations.</p></div></a>
+    <a class="tile" href="research.html"><div class="img"><img src="images/tile-research.jpg" alt="Research picture"></div>
+      <div class="body"><h3>Research</h3><p>Chemistry–climate modelling, air quality and health.</p></div></a>
+    <a class="tile" href="projects.html"><div class="img"><img src="images/tile-projects.jpg" alt="Projects picture"></div>
+      <div class="body"><h3>Projects</h3><p>IM4CA, EACH, EMME-CARE, CATALYSE, FOCI and more.</p></div></a>
+    <a class="tile" href="teaching.html"><div class="img"><img src="images/tile-teaching.jpg" alt="Teaching picture"></div>
+      <div class="body"><h3>Teaching</h3><p>Courses in Mainz, Trieste and Nicosia.</p></div></a>
+    <a class="tile" href="publications.html"><div class="img"><img src="images/tile-publications.jpg" alt="Publications picture"></div>
+      <div class="body"><h3>Publications</h3><p>Full, searchable list from ORCID.</p></div></a>
   </div>
-</section>
-
-<section id="projects">
-  <div class="wrap">
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="card"><span class="tag">Ongoing</span><h3>IM4CA</h3><p>Investigating Methane for Climate Action: regional and global sources and sinks of atmospheric methane.</p><a class="more" href="https://im4ca.eu">im4ca.eu →</a></div>
-      <div class="card"><span class="tag">Ongoing</span><h3>EACH</h3><p>Artificial Intelligence Emulating Atmospheric Chemistry (DFG), with the Barcelona Supercomputing Center and Freie Universität Berlin.</p></div>
-      <div class="card"><span class="tag">Ongoing</span><h3>EMME-CARE</h3><p>Eastern Mediterranean and Middle East Climate and Atmosphere Research Center at The Cyprus Institute.</p><a class="more" href="https://emme-care.cyi.ac.cy/about/">emme-care →</a></div>
-      <div class="card"><span class="tag">Ongoing</span><h3>CATALYSE</h3><p>Climate change, health co-benefits and the use of health evidence in decision making.</p><a class="more" href="https://catalysehorizon.eu/">catalysehorizon.eu →</a></div>
-      <div class="card"><span class="tag">Ongoing</span><h3>FOCI</h3><p>Non-CO₂ forcers and their climate, weather, air quality and health impacts: Earth system and regional models and scenarios for Europe.</p><a class="more" href="https://www.project-foci.eu/wp/">project-foci.eu →</a></div>
-      <div class="card"><span class="tag">Past</span><h3>CAMS42 · PalMod</h3><p>Gas-phase chemistry for ECMWF's C-IFS in the Copernicus Atmosphere Monitoring Service (2016–2019); EMAC simulations from the Last Glacial Maximum to the present in PalMod.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="cv">
-  <div class="wrap">
-    <h2>Curriculum vitae</h2>
-    <div class="cols">
-      <div>
-        <h3 class="muted" style="margin-bottom:18px">Positions</h3>
-        <ul class="tl">
-          <li><div class="when">2022 – present</div><div class="what">Adjunct Associate Professor</div><div class="where">The Cyprus Institute, Nicosia</div></li>
-          <li><div class="when">2012 – present</div><div class="what">Group Leader</div><div class="where">Max Planck Institute for Chemistry, Mainz</div></li>
-          <li><div class="when">2019 – 2020</div><div class="what">Scientist</div><div class="where">International Centre for Theoretical Physics (ICTP), Trieste</div></li>
-          <li><div class="when">2011 – 2012</div><div class="what">Postdoc</div><div class="where">ICTP, Trieste</div></li>
-          <li><div class="when">2008 – 2011</div><div class="what">Associate Research Scientist</div><div class="where">The Cyprus Institute, Nicosia</div></li>
-          <li><div class="when">2007 – 2008</div><div class="what">Postdoctoral Researcher</div><div class="where">Max Planck Institute for Chemistry, Mainz</div></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="muted" style="margin-bottom:18px">Education</h3>
-        <ul class="tl">
-          <li><div class="when">2007</div><div class="what">PhD in Physics</div><div class="where">Johannes Gutenberg-Universität Mainz</div></li>
-          <li><div class="when">2003</div><div class="what">Degree (Laurea) in Physics</div><div class="where">Università degli Studi di Padova</div></li>
-          <li><div class="when">2002</div><div class="what">Imperial College International Diploma</div><div class="where">Imperial College London</div></li>
-        </ul>
-        <h3 class="muted" style="margin:28px 0 8px">Habilitations &amp; memberships</h3>
-        <ul class="plain">
-          <li><span class="yr">2023</span>Faculty member, <a href="https://www.mpgc-mainz.de">Max Planck Graduate Center</a></li>
-          <li><span class="yr">2022</span>Right to supervise doctorates, University of Mainz (FB 08, Meteorology)</li>
-          <li><span class="yr">2016</span>Italian national habilitation (ASN), full professor, 04/A4 Geophysics</li>
-          <li><span class="yr">2016</span>Italian national habilitation (ASN), associate professor, 02/C1 Astrophysics</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="teaching">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <h2>Teaching</h2>
-        <ul class="plain">
-          <li><span class="yr">2022 –</span><strong>Atmospheric modelling</strong><br><span class="muted">The Cyprus Institute, Nicosia</span></li>
-          <li><span class="yr">2019 –</span><strong>Global biogeochemical cycles</strong><br><span class="muted">ICTP, Trieste</span></li>
-          <li><span class="yr">2019 – 2021</span><strong>Global and regional climate change</strong><br><span class="muted">University of Trieste, Biology Department</span></li>
-          <li><span class="yr">2017 – 2018</span><strong>Ocean–atmosphere interactions</strong><br><span class="muted">University of Mainz, Meteorology</span></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Service</h2>
-        <ul class="plain">
-          <li>Editorial Board, <a href="https://www.atmospheric-chemistry-and-physics.net">Atmospheric Chemistry and Physics</a></li>
-          <li>Editorial Board, <a href="https://online.ucpress.edu/elementa">Elementa: Science of the Anthropocene</a></li>
-          <li>Member of the <a href="https://www.dkrz.de">DKRZ</a> user group</li>
-          <li>MPIC contact person for the <a href="https://www.dkrz.de">DKRZ</a> and <a href="https://www.mpcdf.mpg.de">MPCDF</a> supercomputing centres</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="publications">
-  <div class="wrap">
-    <h2>Publications</h2>
-    <p class="muted" style="margin-top:-14px">This list loads automatically from my <a href="https://orcid.org/0000-0003-2440-6104">ORCID record</a>.
-      For citation metrics, see <a href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>.</p>
-    <div class="pubbar">
-      <input id="q" type="search" placeholder="Filter by title, journal or year…" aria-label="Filter publications">
-      <span id="count" class="muted"></span>
-    </div>
-    <ul id="pubs"><li class="muted" style="display:block">Loading publications…</li></ul>
-    <button id="pubmore" class="btn" hidden>Show all</button>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <div class="grid">
-      <div class="card"><h3>Address</h3><p>Max Planck Institute for Chemistry<br>Atmospheric Chemistry Department<br>Hahn-Meitner-Weg 1<br>55128 Mainz, Germany<br>Office A.3.05</p></div>
-      <div class="card"><h3>Email &amp; phone</h3><p><a id="mail" href="#">andrea.pozzer [at] mpic.de</a><br>+49 6131 305 4600</p></div>
-      <div class="card"><h3>Profiles</h3><p>
-        <a href="https://orcid.org/0000-0003-2440-6104">ORCID 0000-0003-2440-6104</a><br>
-        <a href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a><br>
-        <a href="https://www.webofscience.com/wos/author/record/L-4872-2013">ResearcherID L-4872-2013</a><br>
-        <a href="https://loop.frontiersin.org/people/275887/overview">Frontiers Loop</a></p></div>
-    </div>
-  </div>
-</section>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© <span id="yr"></span> Andrea Pozzer</span>
-    <span>Max Planck Institute for Chemistry, Mainz</span>
-  </div>
-</footer>
-
-<script>
-document.getElementById('yr').textContent = new Date().getFullYear();
-// assemble email at runtime to reduce spam harvesting
-(function(){var u='andrea.pozzer',d='mpic.de',a=document.getElementById('mail');a.href='mailto:'+u+'@'+d;a.textContent=u+'@'+d;})();
-
-// Publications from the ORCID public API
-(function(){
-  var ORCID='0000-0003-2440-6104', SHOW=25, all=[], expanded=false;
-  var list=document.getElementById('pubs'), q=document.getElementById('q'),
-      more=document.getElementById('pubmore'), count=document.getElementById('count');
-  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function render(){
-    var term=q.value.trim().toLowerCase();
-    var items=all.filter(function(p){return !term||(p.title+' '+p.journal+' '+p.year).toLowerCase().indexOf(term)>-1});
-    var shown=(expanded||term)?items:items.slice(0,SHOW);
-    list.innerHTML=shown.map(function(p){
-      var t=p.url?'<a href="'+esc(p.url)+'">'+esc(p.title)+'</a>':esc(p.title);
-      return '<li><span class="y">'+esc(p.year)+'</span><div><div class="t">'+t+'</div>'+(p.journal?'<div class="j">'+esc(p.journal)+'</div>':'')+'</div></li>';
-    }).join('')||'<li class="muted" style="display:block">No matches.</li>';
-    count.textContent=items.length+' publications';
-    more.hidden=expanded||!!term||items.length<=SHOW;
-  }
-  more.onclick=function(){expanded=true;render()};
-  q.oninput=render;
-  fetch('https://pub.orcid.org/v3.0/'+ORCID+'/works',{headers:{Accept:'application/json'}})
-    .then(function(r){if(!r.ok)throw r;return r.json()})
-    .then(function(d){
-      var seen={};
-      all=(d.group||[]).map(function(g){
-        var s=g['work-summary'][0], doi=null;
-        (g['external-ids']&&g['external-ids']['external-id']||[]).forEach(function(e){if(e['external-id-type']==='doi')doi=e['external-id-value']});
-        return {title:s.title&&s.title.title&&s.title.title.value,
-                journal:s['journal-title']&&s['journal-title'].value,
-                year:s['publication-date']&&s['publication-date'].year&&s['publication-date'].year.value||'',
-                url:doi?'https://doi.org/'+doi:(s.url&&s.url.value)};
-      }).filter(function(p){
-        if(!p.title)return false;
-        var k=p.title.toLowerCase().replace(/\W/g,'');
-        if(seen[k])return false; seen[k]=1; return true;
-      }).sort(function(a,b){return (b.year||0)-(a.year||0)});
-      render();
-    })
-    .catch(function(){
-      list.innerHTML='<li class="muted" style="display:block">The publication list could not be loaded. See <a href="https://orcid.org/'+ORCID+'">ORCID</a> or <a href="https://scholar.google.com/citations?user=ds24gXEAAAAJ&hl=en">Google Scholar</a>.</li>';
-    });
-})();
-</script>
+<footer><div class="wrap"><span>© <span class="js-year"></span> Andrea Pozzer</span><span>Max Planck Institute for Chemistry, Mainz</span></div></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
