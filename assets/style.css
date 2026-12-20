@@ -150,3 +150,6 @@ figure.pic figcaption a{color:inherit;text-decoration:underline;text-decoration-
 .card figure.logo img{width:auto;height:auto;max-width:62%;max-height:62%;object-fit:contain}
 .inline-logo{height:24px;width:auto;display:inline-block;vertical-align:-6px;margin-right:10px;border-radius:3px}
 .tl .where img{height:20px;width:auto;display:inline-block;vertical-align:-4px;margin-right:8px;border-radius:3px}
+.card p.credit{margin-top:12px;font-size:.72rem;color:var(--muted);opacity:.85}
+.card p.credit a{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
+.card figure img.fig{object-fit:contain;background:#fff;padding:8px}
