@@ -4,4 +4,4 @@
 - From the MPIC website: andrea.jpg, wordcloud.jpg, model-scales.jpg, research-omo.jpg,
   research-mortality.png, research-ozone.jpg, research-nucleation.jpg.
 - Institution logos (logo-*.png) from Wikimedia Commons / Wikipedia.
-- project-*.jpg: freely licensed (public domain / CC) images from Wikimedia Commons, credited on projects.html.
+- project-*.jpg: freely licensed images from Wikimedia Commons (CC / public domain) and NASA (public domain), credited on projects.html.
