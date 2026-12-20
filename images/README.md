@@ -1,12 +1,10 @@
 # Pictures
 
-Pictures in use: photos and figures from the MPIC website; institution logos (logo-*.png, tile-teaching.png) from Wikimedia Commons / Wikipedia;
-project-*.jpg are freely licensed (public domain / CC) images from Wikimedia Commons, credited on projects.html.
-andrea.jpg, group-2025.jpg, wordcloud.jpg, model-scales.jpg, research-omo.jpg,
-research-mortality.png, research-ozone.jpg, research-nucleation.jpg
+- Own photos: photo-official.jpg, hobby-climbing.jpg (web copies; originals are git-ignored).
+- From the MPIC website: andrea.jpg, wordcloud.jpg, model-scales.jpg, research-omo.jpg,
+  research-mortality.png, research-ozone.jpg, research-nucleation.jpg.
+- Institution logos (logo-*.png) from Wikimedia Commons / Wikipedia.
+- project-*.jpg: freely licensed (public domain / CC) images from Wikimedia Commons, credited on projects.html.
 
-Still-empty picture slots (shown as a dashed placeholder until you add a file with this exact name):
+Still-empty picture slot (shown as a dashed placeholder until you add a file with this exact name):
 - images/research-ml.jpg
-- images/teaching-1.jpg
-- images/teaching-2.jpg
-- images/teaching-3.jpg
