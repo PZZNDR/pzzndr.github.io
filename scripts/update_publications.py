@@ -3,6 +3,8 @@
 Update the publication list on publications.html from public web data.
 
   1. Reads the list of works from the ORCID public API.
+     Preprints, discussion papers, conference abstracts, supplements and
+     referee comments are skipped (see is_excluded); only published works remain.
   2. Completes each entry (authors, volume, pages, ...) from Crossref using its DOI.
   3. Writes assets/publications.json (also used as a cache, so only new DOIs are
      looked up on later runs) and rewrites the list in publications.html between
@@ -35,9 +37,27 @@ DATA = ROOT / "assets" / "publications.json"
 START, END = "<!-- PUBS:START -->", "<!-- PUBS:END -->"
 UA = "personal-website-publication-updater/1.0 (python-urllib)"
 
+# ---- what is NOT listed: preprints and other non-final items
+EXCLUDE_TYPES = {"preprint"}
+EXCLUDE_DOI = re.compile(
+    r"egusphere"                                   # EGU abstracts and EGUsphere preprints
+    r"|10\.5194/[a-z]+-\d{4}-\d+"                  # Copernicus discussion papers (acp-2021-584, gmd-2024-166, ...)
+    r"|10\.5194/(acpd|amtd|gmdd|bgd|essdd|cpd|tcd|hessd|nhessd|osd|sed|esdd|wcd|ard)-"  # old *D journals
+    r"|-supplement$"                               # supplementary material
+    r"|-(ac|rc|ec|cc)\d+$"                         # author/referee/editor/community comments
+    r"|10\.21203/rs\.|10\.22541/|essoar|arxiv|rxiv|preprints\.org",  # preprint servers
+    re.I)
+
+
+def is_excluded(w):
+    return (w.get("type") in EXCLUDE_TYPES
+            or EXCLUDE_DOI.search(w.get("doi") or "") is not None
+            or (w.get("title") or "").lower().startswith("supplementary material"))
+
+
 TYPE_LABELS = {
     "journal-article": None, "book-chapter": "Book chapter", "book": "Book",
-    "conference-paper": "Conference paper", "preprint": "Preprint",
+    "conference-paper": "Conference paper",
     "data-set": "Dataset", "report": "Report", "dissertation-thesis": "Thesis",
     "software": "Software", "other": None,
 }
@@ -188,7 +208,9 @@ def main():
 
     print(f"Reading ORCID {ORCID} ...")
     works = orcid_works()
-    print(f"  {len(works)} works on ORCID")
+    n = len(works)
+    works = [w for w in works if not is_excluded(w)]
+    print(f"  {n} works on ORCID, {n - len(works)} preprints/abstracts/supplements skipped")
 
     # de-duplicate by DOI, then by normalised title
     seen_doi, seen_title, uniq = set(), set(), []

@@ -1,20 +1,5 @@
 [
  {
-  "doi": "10.5194/egusphere-egu26-13578",
-  "title": "Additional OClO formation due to major forest fires and volcanic eruptions: comparison between TROPOMI measurements and EMAC model simulations",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-13578",
-  "authors": [
-   "Pukite, J.",
-   "Ziegler, S.",
-   "Brühl, C.",
-   "Pozzer, A.",
-   "Wagner, T."
-  ]
- },
- {
   "doi": "10.1029/2025gl121309",
   "title": "Air Quality Penalty in Southeast Asia Driven by AMOC Slowdown",
   "journal": "Geophysical Research Letters",
@@ -32,60 +17,6 @@
   "volume": "53",
   "issue": "8",
   "pages": "e2025GL121309"
- },
- {
-  "doi": "10.5194/egusphere-2026-5595",
-  "title": "Airborne measurements and model evaluation of dimethyl sulfide over the Amazon rainforest and Pacific Ocean",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2026-5595",
-  "authors": [
-   "Krumm, B. E.",
-   "Kohl, M.",
-   "Martin, A.",
-   "Byron, J.",
-   "Gutmann, A.",
-   "Hewson, M.",
-   "Lelieveld, J.",
-   "Pozzer, A.",
-   "Williams, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-18527",
-  "title": "Atmospheric methane sink isotope fractionation throughout last six decades: Projections using new kinetic data and implications for CH4 budget",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-18527",
-  "authors": [
-   "Gromov, S.",
-   "Chen, C. C.",
-   "Johnson, M. S.",
-   "Mikkelsen, M. K.",
-   "Pozzer, A.",
-   "Röckmann, T."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-18698",
-  "title": "Changes in global atmospheric oxidant chemistry from land cover conversion",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-18698",
-  "authors": [
-   "Pozzer, A.",
-   "Gromov, S.",
-   "Nussbaumer, C.",
-   "Stecher, L.",
-   "Kohl, M.",
-   "Ruhl, S.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Vella, R."
-  ]
  },
  {
   "doi": "10.1029/2025gh001636",
@@ -136,64 +67,6 @@
   "pages": "499"
  },
  {
-  "doi": "10.21203/rs.3.rs-8843405/v1",
-  "title": "El Niño heat extremes suppress soil isoprene uptake capacity in the Amazon rainforest",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.21203/rs.3.rs-8843405/v1",
-  "authors": [
-   "Pugliese, G.",
-   "Schüttler, J.",
-   "Byron, J.",
-   "Finck, J.",
-   "Martin, A.",
-   "Edtbauer, A.",
-   "Dias-Junior, C.",
-   "D’Oliveira, F. A. F.",
-   "Pöhlker, C.",
-   "Pozzer, A.",
-   "Gleixner, G.",
-   "Trumbore, S.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-4376",
-  "title": "Exposure to fine particulate matter and inequalities across countries ",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-4376",
-  "authors": [
-   "Akritidis, D.",
-   "Moellendorf, D.",
-   "Georgoulias, A. K.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-16817",
-  "title": "Global aerosol distributions and composition from the Earth's surface to the stratosphere",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-16817",
-  "authors": [
-   "Kohl, M.",
-   "Brühl, C.",
-   "Tost, H.",
-   "Xenofontos, C.",
-   "Christoudias, T.",
-   "Köllner, F.",
-   "Joppe, P.",
-   "Schneider, J.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/gmd-19-911-2026",
   "title": "Global atmospheric hydrogen chemistry and source-sink budget equilibrium simulation with the EMAC v2.55 model",
   "journal": "Geoscientific Model Development",
@@ -213,23 +86,6 @@
   "volume": "19",
   "issue": "2",
   "pages": "911-931"
- },
- {
-  "doi": "10.5194/egusphere-egu26-21724",
-  "title": "Global Health Map: Coupling EMAC and KM-SUB-ELF to estimate air pollution health effects using accurate iron soluble fractions",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-21724",
-  "authors": [
-   "Krüger, M.",
-   "Klingmüller, K.",
-   "Rosanka, S.",
-   "Lelieveld, J.",
-   "Pöschl, U.",
-   "Pozzer, A.",
-   "Berkemeier, T."
-  ]
  },
  {
   "doi": "10.1029/2025gl117732",
@@ -252,22 +108,6 @@
   "pages": "e2025GL117732"
  },
  {
-  "doi": "10.5194/egusphere-egu26-13178",
-  "title": "Impact of iron-containing dust on atmospheric oxidation processes",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-13178",
-  "authors": [
-   "Rosanka, S.",
-   "Klingmüller, K.",
-   "Sander, R.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Taraborrelli, D."
-  ]
- },
- {
   "doi": "10.1016/j.atmosenv.2026.122185",
   "title": "Impacts of mitigating regional and trans-regional anthropogenic emissions on aerosols and meteorology over the non-attainment cities of western India",
   "journal": "Atmospheric Environment",
@@ -286,87 +126,6 @@
   ],
   "volume": "382",
   "pages": "122185"
- },
- {
-  "doi": "10.5194/egusphere-2026-371",
-  "title": "Interactive Simulation of Methane and Hydrogen Soil Deposition in ECHAM5/MESSy Atmospheric Chemistry Model (EMAC) v2.55 with the new Submodel BIODEP (v1.0)",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2026-371",
-  "authors": [
-   "Martin, A.",
-   "Klingmüller, K.",
-   "Steil, B.",
-   "Gromov, S.",
-   "Lee, Y. R.",
-   "Chang, D. Y.",
-   "Surawski, N.",
-   "Lelieveld, J.",
-   "Jeong, S.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-18139",
-  "title": "Interactive Simulation of Methane and Hydrogen Soil Deposition Using the Newly Implemented BIODEP Submodel of the ECHAM5/MESSy Atmospheric Chemistry Model (EMAC) v2.55",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-18139",
-  "authors": [
-   "Martin, A.",
-   "Klingmüller, K.",
-   "Steil, B.",
-   "Gromov, S.",
-   "Lee, Y. R.",
-   "Chang, D. Y.",
-   "Surawski, N.",
-   "Lelieveld, J.",
-   "Jeong, S.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-11562",
-  "title": "Linking MAX-DOAS measurements of formaldehyde and glyoxal to precursor substances at the canopy-atmosphere-interface at ATTO",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-11562",
-  "authors": [
-   "Donner, S.",
-   "Lauster, B.",
-   "Ziegler, S.",
-   "Artaxo, P.",
-   "Beirle, S.",
-   "Edtbauer, A.",
-   "Kuhn, L.",
-   "Machado, L. A. T.",
-   "Pozzer, A.",
-   "Ringsdorf, A.",
-   "Williams, J.",
-   "Wagner, T."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu26-18230",
-  "title": "Methanesulfonic acid revealed as major driver of particle formation over polar regions and the Southern Ocean: a global EMAC study",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-18230",
-  "authors": [
-   "Ruhl, S.",
-   "Kohl, M.",
-   "Xenofontos, C.",
-   "Baalbaki, R.",
-   "Vella, R.",
-   "Tost, H.",
-   "Christoudias, T.",
-   "Sander, R.",
-   "Pozzer, A."
-  ]
  },
  {
   "doi": "10.1039/d6ea00046k",
@@ -468,25 +227,6 @@
   "pages": "1131-1146"
  },
  {
-  "doi": "10.5194/egusphere-egu26-3054",
-  "title": "Particulate matter–related mortality in the 21st century: disparities between rural and urban areas and across income groups",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-3054",
-  "authors": [
-   "Georgoulias, A. K.",
-   "Lelieveld, J.",
-   "Pozzer, A.",
-   "Steffens, B.",
-   "Klingmüller, K.",
-   "Akritidis, D.",
-   "Alexandri, G.",
-   "Zanis, P.",
-   "Sciare, J."
-  ]
- },
- {
   "doi": "10.1088/2752-5309/ae868a",
   "title": "Projected excess mortality from PM2.5 exposure in Europe under future climate and sociodemographic pathways",
   "journal": "Environmental Research: Health",
@@ -503,22 +243,6 @@
   "volume": "4",
   "issue": "3",
   "pages": "035012"
- },
- {
-  "doi": "10.5194/egusphere-egu26-5792",
-  "title": "Sector-segregated anthropogenic impacts on PM2.5 over western India based on regional air quality modeling",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-5792",
-  "authors": [
-   "Shekhar, S.",
-   "Dhaka, S.",
-   "Vaishya, A.",
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Sharma, A."
-  ]
  },
  {
   "doi": "10.1016/j.envpol.2026.129061",
@@ -562,26 +286,6 @@
   "pages": "10355-10377"
  },
  {
-  "doi": "10.5194/egusphere-2026-499-supplement",
-  "title": "Supplementary material to \"Sources and variability of surface ozone over the Tibetan Plateau revealed by in situ observations and EMAC model simulations\"",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2026-499-supplement",
-  "authors": [
-   "Zou, Y.",
-   "Ma, J.",
-   "Liu, N.",
-   "Lin, W.",
-   "Xu, X.",
-   "Li, Y.",
-   "Cheng, S.",
-   "Zheng, X.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
   "doi": "10.1093/ije/dyag130",
   "title": "The impact of improved air quality on low birth weight and health inequalities in Spain from 2010 to 2018",
   "journal": "International Journal of Epidemiology",
@@ -598,20 +302,6 @@
   "volume": "55",
   "issue": "4",
   "pages": "dyag130"
- },
- {
-  "doi": "10.5194/egusphere-egu26-18901",
-  "title": "Updated PM2.5  Mortality Estimates for Europe in Coming Decades via the CATALYSE Project",
-  "journal": null,
-  "year": "2026",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu26-18901",
-  "authors": [
-   "Steffens, B.",
-   "Pozzer, A.",
-   "Tonne, C.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.1016/j.atmosenv.2025.121535",
@@ -640,24 +330,6 @@
   "pages": "121535"
  },
  {
-  "doi": "10.5194/egusphere-egu25-4224",
-  "title": "Atmospheric health burden across the century and the accelerating impact of temperature compared to pollution",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-4224",
-  "authors": [
-   "Pozzer, A.",
-   "Steffens, B.",
-   "Proestos, Y.",
-   "Sciare, J.",
-   "Akritidis, D.",
-   "Chowdhury, S.",
-   "Burkart, K.",
-   "Bacer, S."
-  ]
- },
- {
   "doi": "10.1038/s41467-025-64764-6",
   "title": "Author Correction: Impacts of convection, chemistry, and forest clearing on biogenic volatile organic compounds over the Amazon",
   "journal": "Nature Communications",
@@ -682,21 +354,26 @@
   "pages": "8748"
  },
  {
-  "doi": "10.5194/egusphere-egu24-9137",
-  "title": "Changes in atmospheric aerosols from reduced BVOC precursors in future deforestation scenarios",
-  "journal": null,
+  "doi": "10.5194/acp-25-9885-2025",
+  "title": "Changes in global atmospheric oxidant chemistry from land cover conversion",
+  "journal": "Atmospheric Chemistry and Physics",
   "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-9137",
+  "type": "journal-article",
+  "url": "https://doi.org/10.5194/acp-25-9885-2025",
   "authors": [
    "Vella, R.",
-   "Forrest, M.",
-   "Tsimpidi, A.",
-   "Pozzer, A.",
-   "Hickler, T.",
+   "Gromov, S.",
+   "Nussbaumer, C. M.",
+   "Stecher, L.",
+   "Kohl, M.",
+   "Ruhl, S.",
+   "Tost, H.",
    "Lelieveld, J.",
-   "Tost, H."
-  ]
+   "Pozzer, A."
+  ],
+  "volume": "25",
+  "issue": "17",
+  "pages": "9885-9904"
  },
  {
   "doi": "10.5194/acp-25-2667-2025",
@@ -750,33 +427,6 @@
   "pages": "2667-2694"
  },
  {
-  "doi": "10.5194/egusphere-egu24-9208",
-  "title": "Combined machine learning model of aeolian dust and surface soil moisture",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-9208",
-  "authors": [
-   "Klingmüller, K.",
-   "Arns, J.",
-   "Martin, A.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-8499",
-  "title": "Country-to-country exchanges of PM2.5 related mortality over the Mediterranean",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-8499",
-  "authors": [
-   "Akritidis, D.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/acp-25-7111-2025",
   "title": "Drivers of change in peak-season surface ozone concentrations and impacts on human health over the historical period (1850–2014)",
   "journal": "Atmospheric Chemistry and Physics",
@@ -825,98 +475,6 @@
   "pages": "14987-15007"
  },
  {
-  "doi": "10.5194/egusphere-2025-1477",
-  "title": "Enhancement of O₃–CO ratios at tropospheric subtropical latitudes: Photochemistry and stratospheric influence",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-1477",
-  "authors": [
-   "Ort, L.",
-   "Pozzer, A.",
-   "Hoor, P.",
-   "Obersteiner, F.",
-   "Zahn, A.",
-   "Ryerson, T. B.",
-   "Thompson, C. R.",
-   "Peischl, J.",
-   "Commane, R.",
-   "Daube, B.",
-   "Bourgeois, I.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-1559",
-  "title": "Global atmospheric hydrogen chemistry and long-term source-sink budget simulation with the EMAC v2.55 model",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-1559",
-  "authors": [
-   "Surawski, N.",
-   "Steil, B.",
-   "Brühl, C.",
-   "Gromov, S.",
-   "Klingmüller, K.",
-   "Martin, A.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu25-2884",
-  "title": "Health gains from particulate air pollution controls in China",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-2884",
-  "authors": [
-   "Georgoulias, A. K.",
-   "Lelieveld, J.",
-   "Klingmüller, K.",
-   "Akritidis, D.",
-   "Pozzer, A.",
-   "Alexandri, G.",
-   "Bilal, M.",
-   "Cheng, Y.",
-   "Su, H.",
-   "Zanis, P."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-18442",
-  "title": "Health implications of model uncertainties related to carbonaceous aerosols",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-18442",
-  "authors": [
-   "Paisi, N.",
-   "Kushta, J.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu25-14891",
-  "title": "Impacts of anthropogenic emissions on monsoon precipitation over western India: Insights from high-resolution regional modeling",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-14891",
-  "authors": [
-   "Dhaka, S.",
-   "Lakshmi, S.",
-   "Vaishya, A.",
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Ansari, T.",
-   "Sharma, A."
-  ]
- },
- {
   "doi": "10.1038/s41467-025-59953-2",
   "title": "Impacts of convection, chemistry, and forest clearing on biogenic volatile organic compounds over the Amazon",
   "journal": "Nature Communications",
@@ -941,38 +499,6 @@
   "pages": "4692"
  },
  {
-  "doi": "10.5194/egusphere-egu24-2085",
-  "title": "Implementation and Evaluation of the Land Surface Model JSBACH in the ECHAM/MESSy Atmospheric Chemistry Model",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-2085",
-  "authors": [
-   "Martin, A.",
-   "Gayler, V.",
-   "Steil, B.",
-   "Klingmüller, K.",
-   "Jöckel, P.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-8031",
-  "title": "Inequality in the exposure to air pollution and temperature through the century",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-8031",
-  "authors": [
-   "Pozzer, A.",
-   "Chowdhury, S.",
-   "Ma, L.",
-   "Steffens, B."
-  ]
- },
- {
   "doi": "10.5194/acp-25-243-2025",
   "title": "Influence of land cover change on atmospheric organic gases, aerosols, and radiative effects",
   "journal": "Atmospheric Chemistry and Physics",
@@ -991,37 +517,6 @@
   "volume": "25",
   "issue": "1",
   "pages": "243-262"
- },
- {
-  "doi": "10.5194/egusphere-egu25-2882",
-  "title": "Intercomparison of lower-tropospheric NO2 profiles from the CINDI-3 measurement campaign, the CAMS regional model, and the NitroNet neural network",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-2882",
-  "authors": [
-   "Kuhn, L.",
-   "Beirle, S.",
-   "Ziegler, S.",
-   "Pozzer, A.",
-   "Wagner, T."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu25-1726",
-  "title": "Linking ATTO Black Carbon to Rainfall Patterns in the South America-Atlantic Tropical Zone",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-1726",
-  "authors": [
-   "Toledo Machado, L. A.",
-   "Gan, M. A.",
-   "M. Barbosa, H. J.",
-   "Holanda, B.",
-   "Pozzer, A.",
-   "Pöhlker, C."
-  ]
  },
  {
   "doi": "10.1029/2024gl112788",
@@ -1049,41 +544,6 @@
   "pages": "e2024GL112788"
  },
  {
-  "doi": "10.5194/egusphere-2025-5587",
-  "title": "Modelling the deep convective transport of trace gases (CO, NH3 and SO2) from the planetary boundary layer to the Asian summer monsoon anticyclone",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-5587",
-  "authors": [
-   "Ma, J.",
-   "Chen, B.",
-   "He, Q.",
-   "Yan, X.",
-   "Wang, G.",
-   "Cheng, S.",
-   "Steil, B.",
-   "Brühl, C.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-2061",
-  "title": "Modelling the Impact of Ammonia Emissions on New Particle Formation in the Asian Monsoon Upper Troposphere",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-2061",
-  "authors": [
-   "Xenofontos, C.",
-   "Kohl, M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Christoudias, T."
-  ]
- },
- {
   "doi": "10.5194/gmd-18-3985-2025",
   "title": "New submodel for emissions from Explosive Volcanic ERuptions (EVER v1.1) within the Modular Earth Submodel System (MESSy, version 2.55.1)",
   "journal": "Geoscientific Model Development",
@@ -1106,39 +566,6 @@
   "pages": "3985-4007"
  },
  {
-  "doi": "10.5194/egusphere-egu25-8707",
-  "title": "Optimal Physiological Thresholds of Pan-Tropical Forests Using Surface Measurements and ECHAM/MESSy Atmospheric Chemistry Numerical Modeling",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-8707",
-  "authors": [
-   "Cirino, G.",
-   "Martin, A.",
-   "Vella, R.",
-   "Rodrigues, S.",
-   "Palacios, R.",
-   "Galbraith, D.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2024-166",
-  "title": "Optimized step size control within the Rosenbrock solvers for stiff chemical ODE systems in KPP version 2.2.3_rs4",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2024-166",
-  "authors": [
-   "Dreger, R.",
-   "Kirfel, T.",
-   "Pozzer, A.",
-   "Rosanka, S.",
-   "Sander, R.",
-   "Taraborrelli, D."
-  ]
- },
- {
   "doi": "10.5194/gmd-18-4273-2025",
   "title": "Optimized step size control within the Rosenbrock solvers for stiff chemical ordinary differential equation systems in KPP version 2.2.3_rs4",
   "journal": "Geoscientific Model Development",
@@ -1156,169 +583,6 @@
   "volume": "18",
   "issue": "13",
   "pages": "4273-4291"
- },
- {
-  "doi": "10.5194/egusphere-egu25-14890",
-  "title": "Quantifying the sources of anthropogenic aerosols over western India",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-14890",
-  "authors": [
-   "Shekhar, S.",
-   "Dhaka, S.",
-   "Vaishya, A.",
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Sharma, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-18402",
-  "title": "Sensitivity of organic aerosol optical properties to improved representation of brown carbon in the EMAC model",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-18402",
-  "authors": [
-   "Gromov, S.",
-   "Taraborrelli, D.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-1800",
-  "title": "Shifts in global atmospheric oxidant chemistry from land cover change",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-1800",
-  "authors": [
-   "Vella, R.",
-   "Gromov, S.",
-   "Nussbaumer, C. M.",
-   "Stecher, L.",
-   "Kohl, M.",
-   "Ruhl, S.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.22541/essoar.174426953.38472712/v1",
-  "title": "Steeply Rising Anthropogenic Pollution Emissions in the Middle East: Air Quality and Climate Impacts",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.22541/essoar.174426953.38472712/v1",
-  "authors": [
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Klingmüller, K.",
-   "Lelieveld, J.",
-   "Stenchikov, G.",
-   "Wada, Y.",
-   "Zittis, G.",
-   "Bourtsoukidis, E.",
-   "Fnais, M.",
-   "Predybaylo, E."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-1477-supplement",
-  "title": "Supplementary material to \"Enhancement of O₃–CO ratios at tropospheric subtropical latitudes: Photochemistry and stratospheric influence\"",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-1477-supplement",
-  "authors": [
-   "Ort, L.",
-   "Pozzer, A.",
-   "Hoor, P.",
-   "Obersteiner, F.",
-   "Zahn, A.",
-   "Ryerson, T. B.",
-   "Thompson, C. R.",
-   "Peischl, J.",
-   "Commane, R.",
-   "Daube, B.",
-   "Bourgeois, I.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-5587-supplement",
-  "title": "Supplementary material to \"Modelling the deep convective transport of trace gases (CO, NH3 and SO2) from the planetary boundary layer to the Asian summer monsoon anticyclone\"",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-5587-supplement",
-  "authors": [
-   "Ma, J.",
-   "Chen, B.",
-   "He, Q.",
-   "Yan, X.",
-   "Wang, G.",
-   "Cheng, S.",
-   "Steil, B.",
-   "Brühl, C.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2024-166-supplement",
-  "title": "Supplementary material to \"Optimized step size control within the Rosenbrock solvers for stiff chemical ODE systems in KPP version 2.2.3_rs4\"",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2024-166-supplement",
-  "authors": [
-   "Dreger, R.",
-   "Kirfel, T.",
-   "Pozzer, A.",
-   "Rosanka, S.",
-   "Sander, R.",
-   "Taraborrelli, D."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-1800-supplement",
-  "title": "Supplementary material to \"Shifts in global atmospheric oxidant chemistry from land cover change\"",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-1800-supplement",
-  "authors": [
-   "Vella, R.",
-   "Gromov, S.",
-   "Nussbaumer, C. M.",
-   "Stecher, L.",
-   "Kohl, M.",
-   "Ruhl, S.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2025-527-supplement",
-  "title": "Supplementary material to \"The influence of ammonia emissions on the size-resolved global atmospheric aerosol composition and acidity\"",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-527-supplement",
-  "authors": [
-   "Wang, X.",
-   "Tsimpidi, A. P.",
-   "Luo, Z.",
-   "Steil, B.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Karydis, V. A."
-  ]
  },
  {
   "doi": "10.1016/j.scitotenv.2025.179897",
@@ -1356,37 +620,6 @@
   "volume": "25",
   "issue": "18",
   "pages": "10559-10586"
- },
- {
-  "doi": "10.5194/egusphere-2025-527",
-  "title": "The influence of ammonia emissions on the size-resolved global atmospheric aerosol composition and acidity",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2025-527",
-  "authors": [
-   "Wang, X.",
-   "Tsimpidi, A. P.",
-   "Luo, Z.",
-   "Steil, B.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Karydis, V. A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-2586",
-  "title": "The metric &#945;(CH3O2) indicates ozone formation sensitivity towards NOx and VOCs in the global troposphere",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-2586",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
  },
  {
   "doi": "10.3390/eesp2025035078",
@@ -1445,46 +678,25 @@
   "pages": "78"
  },
  {
-  "doi": "10.5194/egusphere-egu25-4374",
-  "title": "Unraveling the health impacts of local and cross-border air pollution",
-  "journal": null,
-  "year": "2025",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu25-4374",
-  "authors": [
-   "Akritidis, D.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.26434/chemrxiv-2024-hhn4v",
-  "title": "Differential cardiovascular effects of nano- and micro-particles in mice: Implications for ultrafine and fine particle disease burden in humans",
-  "journal": null,
+  "doi": "10.1038/s41467-024-53649-9",
+  "title": "Atmospheric health burden across the century and the accelerating impact of temperature compared to pollution",
+  "journal": "Nature Communications",
   "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.26434/chemrxiv-2024-hhn4v",
+  "type": "journal-article",
+  "url": "https://doi.org/10.1038/s41467-024-53649-9",
   "authors": [
-   "Kuntic, M.",
-   "Kuntic, I.",
-   "Cleppien, D.",
    "Pozzer, A.",
-   "Nußbaum, D.",
-   "Oelze, M.",
-   "Junglas, T.",
-   "Strohm, L.",
-   "Ubbens, H.",
-   "Daub, S.",
-   "Bayo Jimenez, M. T.",
-   "Danckwardt, S.",
-   "Berkemeier, T.",
-   "Hahad, O.",
-   "Kohl, M.",
-   "Steven, S.",
-   "Stroh, A.",
-   "Lelieveld, J.",
-   "Münzel, T.",
-   "Daiber, A."
-  ]
+   "Steffens, B.",
+   "Proestos, Y.",
+   "Sciare, J.",
+   "Akritidis, D.",
+   "Chowdhury, S.",
+   "Burkart, K.",
+   "Bacer, S."
+  ],
+  "volume": "15",
+  "issue": "1",
+  "pages": "9379"
  },
  {
   "doi": "10.1038/s43247-024-01490-9",
@@ -1551,24 +763,6 @@
   "pages": "843-868"
  },
  {
-  "doi": "10.5194/egusphere-2023-3051",
-  "title": "Evaluation of the coupling of EMACv2.55 and the land surface and vegetation model JSBACHv4",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-3051",
-  "authors": [
-   "Martin, A.",
-   "Gayler, V.",
-   "Steil, B.",
-   "Klingmüller, K.",
-   "Jöckel, P.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/gmd-17-5705-2024",
   "title": "Evaluation of the coupling of EMACv2.55 to the land surface and vegetation model JSBACHv4",
   "journal": "Geoscientific Model Development",
@@ -1616,42 +810,6 @@
   "pages": "23"
  },
  {
-  "doi": "10.5194/essd-2024-314",
-  "title": "High-resolution global ultrafine particle concentrations through a machine learning model and Earth observations",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/essd-2024-314",
-  "authors": [
-   "Georgiades, P.",
-   "Kohl, M.",
-   "Nicolaou, M. A.",
-   "Christoudias, T.",
-   "Pozzer, A.",
-   "Dovrolis, C.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu24-7220",
-  "title": "Impacts of BBOA on the carbon sink of transitional forests in the Cerrado-Amazonian Forest ecotone: results from observational measurements and numerical estimates",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu24-7220",
-  "authors": [
-   "Cirino, G.",
-   "Rodrigues, S.",
-   "Moreira, D.",
-   "Palácios, R.",
-   "Lee, S. C.",
-   "Imbiriba, B.",
-   "Vitorino, M. I.",
-   "Pozzer, A.",
-   "Nogueira, J."
-  ]
- },
- {
   "doi": "10.5194/acp-24-1979-2024",
   "title": "Influences of downward transport and photochemistry on surface ozone over East Antarctica during austral summer: in situ observations and model simulations",
   "journal": "Atmospheric Chemistry and Physics",
@@ -1673,23 +831,6 @@
   "volume": "24",
   "issue": "3",
   "pages": "1979-1995"
- },
- {
-  "doi": "10.5194/egusphere-2024-2014",
-  "title": "Land use change influence on atmospheric organic gases, aerosols, and radiative effects",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2024-2014",
-  "authors": [
-   "Vella, R.",
-   "Forrest, M.",
-   "Pozzer, A.",
-   "Tsimpidi, A. P.",
-   "Hickler, T.",
-   "Lelieveld, J.",
-   "Tost, H."
-  ]
  },
  {
   "doi": "10.1007/s11869-023-01464-4",
@@ -1714,21 +855,6 @@
   "pages": "2091-2104"
  },
  {
-  "doi": "10.5194/egusphere-2024-1196",
-  "title": "NitroNet – A deep-learning NO2 profile retrieval prototype for the TROPOMI satellite instrument",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2024-1196",
-  "authors": [
-   "Kuhn, L.",
-   "Beirle, S.",
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Wagner, T."
-  ]
- },
- {
   "doi": "10.5194/amt-17-6485-2024",
   "title": "NitroNet – a machine learning model for the prediction of tropospheric NO2 profiles from TROPOMI observations",
   "journal": "Atmospheric Measurement Techniques",
@@ -1745,36 +871,6 @@
   "volume": "17",
   "issue": "21",
   "pages": "6485-6516"
- },
- {
-  "doi": "10.22541/au.171052995.51187469/v1",
-  "title": "O 3 formation sensitivity to precursors and lightning in the tropical troposphere based on airborne observations",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.22541/au.171052995.51187469/v1",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Kohl, M.",
-   "Pozzer, A.",
-   "Tadic, I.",
-   "Rohloff, R.",
-   "Marno, D.",
-   "Harder, H.",
-   "Ziereis, H. A.",
-   "Zahn, A.",
-   "Obersteiner, F.",
-   "Hofzumahaus, A.",
-   "Fuchs, H.",
-   "Künstler, C.",
-   "Brune, W. H.",
-   "Ryerson, T. B.",
-   "Peischl, J.",
-   "Thompson, C.",
-   "Bourgeois, I.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
  },
  {
   "doi": "10.5194/acp-24-185-2024",
@@ -1831,28 +927,6 @@
   "pages": "e2024JD041168"
  },
  {
-  "doi": "10.22541/essoar.172838488.83682197/v1",
-  "title": "Persistence of Low Tropospheric Ozone over the Indo-Pacific Warm Pool",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.22541/essoar.172838488.83682197/v1",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Pozzer, A.",
-   "Hewson, M.",
-   "Ort, L.",
-   "Krumm, B.",
-   "Byron, J.",
-   "Williams, J.",
-   "Joppe, P.",
-   "Obersteiner, F.",
-   "Zahn, A.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
   "doi": "10.1038/s43247-024-01682-3",
   "title": "Rising atmospheric levels of fine particulate matter reduce the degree of linear polarisation of light",
   "journal": "Communications Earth &amp; Environment",
@@ -1872,108 +946,6 @@
   "volume": "5",
   "issue": "1",
   "pages": "517"
- },
- {
-  "doi": "10.5194/egusphere-2024-2086-supplement",
-  "title": "Supplementary material to \"Characterization of Brown Carbon absorption in different European environments through source contribution analysis\"",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2024-2086-supplement",
-  "authors": [
-   "Navarro-Barboza, H.",
-   "Rovira, J.",
-   "Obiso, V.",
-   "Pozzer, A.",
-   "Via, M.",
-   "Alastuey, A.",
-   "Querol, X.",
-   "Perez, N.",
-   "Savadkoohi, M.",
-   "Chen, G.",
-   "Yus-Díez, J.",
-   "Ivancic, M.",
-   "Rigler, M.",
-   "Eleftheriadis, K.",
-   "Vratolis, S.",
-   "Zografou, O.",
-   "Gini, M.",
-   "Chazeau, B.",
-   "Marchand, N.",
-   "Prevot, A.",
-   "Dallenbach, K.",
-   "Ehn, M.",
-   "Luoma, K.",
-   "Petäjä, T.",
-   "Tobler, A.",
-   "Necki, J.",
-   "Aurela, M.",
-   "Timonen, H.",
-   "Niemi, J.",
-   "Favez, O.",
-   "Petit, J. E.",
-   "Putaud, J. P.",
-   "Hueglin, C.",
-   "Pascal, N.",
-   "Chauvigné, A.",
-   "Conil, S.",
-   "Pandolfi, M.",
-   "Jorba, O."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2023-3051-supplement",
-  "title": "Supplementary material to \"Evaluation of the coupling of EMACv2.55 and the land surface and vegetation model JSBACHv4\"",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-3051-supplement",
-  "authors": [
-   "Martin, A.",
-   "Gayler, V.",
-   "Steil, B.",
-   "Klingmüller, K.",
-   "Jöckel, P.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2024-2014-supplement",
-  "title": "Supplementary material to \"Land use change influence on atmospheric organic gases, aerosols, and radiative effects\"",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2024-2014-supplement",
-  "authors": [
-   "Vella, R.",
-   "Forrest, M.",
-   "Pozzer, A.",
-   "Tsimpidi, A. P.",
-   "Hickler, T.",
-   "Lelieveld, J.",
-   "Tost, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2024-2200-supplement",
-  "title": "Supplementary material to \"New submodel for emissions from Explosive Volcanic ERuptions (EVER v1.1) within the Modular Earth Submodel System (MESSy, version 2.55.1)\"",
-  "journal": null,
-  "year": "2024",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2024-2200-supplement",
-  "authors": [
-   "Kohl, M.",
-   "Brühl, C.",
-   "Schallock, J.",
-   "Tost, H.",
-   "Jöckel, P.",
-   "Jost, A.",
-   "Beirle, S.",
-   "Höpfner, M.",
-   "Pozzer, A."
-  ]
  },
  {
   "doi": "10.1136/bmj-2023-077784",
@@ -2019,22 +991,6 @@
   "pages": "13301-13327"
  },
  {
-  "doi": "10.5194/egusphere-2023-777",
-  "title": "BVOC emission flux response to the El Niño-Southern Oscillation",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-777",
-  "authors": [
-   "Vella, R.",
-   "Pozzer, A.",
-   "Forrest, M.",
-   "Lelieveld, J.",
-   "Hickler, T.",
-   "Tost, H."
-  ]
- },
- {
   "doi": "10.5194/bg-20-4391-2023",
   "title": "Changes in biogenic volatile organic compound emissions in response to the El Niño–Southern Oscillation",
   "journal": "Biogeosciences",
@@ -2075,26 +1031,6 @@
   "volume": "23",
   "issue": "23",
   "pages": "15165-15180"
- },
- {
-  "doi": "10.5194/egusphere-2023-652",
-  "title": "Comprehensive multiphase chlorine chemistry in the box model CAABA/MECCA: Implications to atmospheric oxidative capacity",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-652",
-  "authors": [
-   "Soni, M.",
-   "Sander, R.",
-   "Sahu, L. K.",
-   "Taraborrelli, D.",
-   "Liu, P.",
-   "Patel, A.",
-   "Girach, I. A.",
-   "Pozzer, A.",
-   "Gunthe, S. S.",
-   "Ojha, N."
-  ]
  },
  {
   "doi": "10.5194/acp-23-119-2023",
@@ -2160,45 +1096,6 @@
   "pages": "6139"
  },
  {
-  "doi": "10.5194/egusphere-egu23-4532",
-  "title": "Impact of reduced aircraft emission on HOx Chemistry in the upper troposphere during BLUESKY Campaign 2020.",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-4532",
-  "authors": [
-   "Sreekumar, S.",
-   "Tsokankunku, A.",
-   "Marno, D.",
-   "Rohloff, R.",
-   "Martinez, M.",
-   "Tadic, I.",
-   "Hamryszczak, Z.",
-   "Pozzer, A.",
-   "Curtius, J.",
-   "Fischer, H.",
-   "Bohn, B.",
-   "Obersteiner, F.",
-   "Lelieveld, J.",
-   "Harder, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-1565",
-  "title": "Isoprene and monoterpene emission response to the El Niño-Southern Oscillation",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-1565",
-  "authors": [
-   "Vella, R.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Forrest, M.",
-   "Tost, H."
-  ]
- },
- {
   "doi": "10.5194/acp-23-5929-2023",
   "title": "Measurement report: Hydrogen peroxide in the upper tropical troposphere over the Atlantic Ocean and western Africa during the CAFE-Africa aircraft campaign",
   "journal": "Atmospheric Chemistry and Physics",
@@ -2224,24 +1121,6 @@
   "pages": "5929-5943"
  },
  {
-  "doi": "10.5194/egusphere-2022-1473",
-  "title": "Modelling of tropospheric NO₂ using WRF-Chem with optimized temporal NOₓ emission profiles derived from in-situ observations – Comparisons to in-situ, satellite, and MAX-DOAS observations over central Europe",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2022-1473",
-  "authors": [
-   "Kuhn, L.",
-   "Beirle, S.",
-   "Kumar, V.",
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Bösch, T.",
-   "Kumar, R.",
-   "Wagner, T."
-  ]
- },
- {
   "doi": "10.1029/2022gh000711",
   "title": "Mortality Attributable to Ambient Air Pollution: A Review of Global Estimates",
   "journal": "GeoHealth",
@@ -2261,225 +1140,22 @@
   "pages": "e2022GH000711"
  },
  {
-  "doi": "10.5194/egusphere-egu23-12650",
-  "title": "Numerical simulation and evaluation of global ultrafine particle concentrations",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-12650",
-  "authors": [
-   "Kohl, M.",
-   "Chowdhury, S.",
-   "Sharma, D.",
-   "Cheng, Y.",
-   "Tripathi, S. N.",
-   "Sebastian, M.",
-   "Pandithurai, G.",
-   "Wang, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-10731",
-  "title": "Oxidation precursors around the Arabian Peninsula – Evaluation of EMAC model results with ship-based measurements of HCHO, H2O2, ROOH and HOx",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-10731",
-  "authors": [
-   "Dienhart, D.",
-   "Brendel, B.",
-   "Crowley, J. N.",
-   "Eger, P. G.",
-   "Harder, H.",
-   "Martinez, M.",
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Schuladen, J.",
-   "Tauer, S.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-905",
-  "title": "Ozone production and chemical regime analysis in the upper tropical troposphere",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-905",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2022-1522-supplement",
-  "title": "Supplementary material to \"Assessment of isoprene and near surface ozone sensitivities to water stress over the Euro-Mediterranean region\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2022-1522-supplement",
-  "authors": [
-   "Strada, S.",
-   "Pozzer, A.",
-   "Giorgi, F.",
-   "Giuliani, G.",
-   "Coppola, E.",
-   "Solmon, F.",
-   "Jiang, X.",
-   "Guenther, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2023-777-supplement",
-  "title": "Supplementary material to \"BVOC emission flux response to the El Niño-Southern Oscillation\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-777-supplement",
-  "authors": [
-   "Vella, R.",
-   "Pozzer, A.",
-   "Forrest, M.",
-   "Lelieveld, J.",
-   "Hickler, T.",
-   "Tost, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2023-652-supplement",
-  "title": "Supplementary material to \"Comprehensive multiphase chlorine chemistry in the box model CAABA/MECCA: Implications to atmospheric oxidative capacity\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-652-supplement",
-  "authors": [
-   "Soni, M.",
-   "Sander, R.",
-   "Sahu, L. K.",
-   "Taraborrelli, D.",
-   "Liu, P.",
-   "Patel, A.",
-   "Girach, I. A.",
-   "Pozzer, A.",
-   "Gunthe, S. S.",
-   "Ojha, N."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2023-1524-supplement",
-  "title": "Supplementary material to \"Influences of downward transport and photochemistry on surface ozone over East Antarctica during austral summer: in situ observations and model simulations\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-1524-supplement",
-  "authors": [
-   "Girach, I. A.",
-   "Ojha, N.",
-   "Nair, P. R.",
-   "Subrahmanyam, K. V.",
-   "Koushik, N.",
-   "Nazeer, M. M.",
-   "Kiran Kumar, N.",
-   "Babu, S. N. S.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2022-1473-supplement",
-  "title": "Supplementary material to \"Modelling of tropospheric NO₂ using WRF-Chem with optimized temporal NOₓ emission profiles derived from in-situ observations – Comparisons to in-situ, satellite, and MAX-DOAS observations over central Europe\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2022-1473-supplement",
-  "authors": [
-   "Kuhn, L.",
-   "Beirle, S.",
-   "Kumar, V.",
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Bösch, T.",
-   "Kumar, R.",
-   "Wagner, T."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-2023-816-supplement",
-  "title": "Supplementary material to \"What controls ozone sensitivity in the upper tropical troposphere?\"",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-2023-816-supplement",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Fischer, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-11211",
+  "doi": "10.5194/acp-23-471-2023",
   "title": "The effect of ash, water vapor, and heterogeneous chemistry on the evolution of a Pinatubo-size volcanic cloud",
-  "journal": null,
+  "journal": "Atmospheric Chemistry and Physics",
   "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-11211",
+  "type": "journal-article",
+  "url": "https://doi.org/10.5194/acp-23-471-2023",
   "authors": [
-   "AbdelKader, M.",
+   "Abdelkader, M.",
    "Stenchikov, G.",
    "Pozzer, A.",
    "Tost, H.",
    "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-6641",
-  "title": "The temperature sensitivity of mono- and sesquiterpene emissions from terrestrial vegetation: Insights from a meta-analysis",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-6641",
-  "authors": [
-   "Bourtsoukidis, E.",
-   "Pozzer, A.",
-   "Williams, J.",
-   "Makowski, D.",
-   "Peñuelas, J.",
-   "Matthaios, V.",
-   "Economou, T.",
-   "Lazoglou, G.",
-   "Yañez-Serrano, A. M.",
-   "Nölscher, A.",
-   "Lelieveld, J.",
-   "Ciais, P.",
-   "Vrekoussis, M.",
-   "Daskalakis, N.",
-   "Sciare, J."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu23-3818",
-  "title": "Towards more realistic modelling of tropospheric NO2 with WRF-Chem using fine-tuned temporal emission profiles",
-  "journal": null,
-  "year": "2023",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/egusphere-egu23-3818",
-  "authors": [
-   "Kuhn, L.",
-   "Beirle, S.",
-   "Kumar, V.",
-   "Osipov, S.",
-   "Pozzer, A.",
-   "Bösch, T.",
-   "Kumar, R.",
-   "Wagner, T."
-  ]
+  ],
+  "volume": "23",
+  "issue": "1",
+  "pages": "471-500"
  },
  {
   "doi": "10.5194/acp-23-12651-2023",
@@ -2649,28 +1325,6 @@
   "pages": "107020"
  },
  {
-  "doi": "10.5194/acp-2022-693",
-  "title": "Hydrogen peroxide in the upper tropical troposphere over the Atlantic Ocean and western Africa during the CAFE-Africa aircraft campaign",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2022-693",
-  "authors": [
-   "Hamryszczak, Z.",
-   "Dienhart, D.",
-   "Brendel, B.",
-   "Rohloff, R.",
-   "Marno, D.",
-   "Martinez, M.",
-   "Harder, H.",
-   "Pozzer, A.",
-   "Bohn, B.",
-   "Zöger, M.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
   "doi": "10.5194/acp-22-47-2022",
   "title": "Impact of non-ideality on reconstructing spatial and temporal variations in aerosol acidity with multiphase buffer theory",
   "journal": "Atmospheric Chemistry and Physics",
@@ -2687,32 +1341,6 @@
   "volume": "22",
   "issue": "1",
   "pages": "47-63"
- },
- {
-  "doi": "10.21203/rs.3.rs-1686416/v1",
-  "title": "Inferring the diurnal variability of OH radical concentrations over the Amazon from BVOC measurements",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.21203/rs.3.rs-1686416/v1",
-  "authors": [
-   "Ringsdorf, A.",
-   "Edtbauer, A.",
-   "de Arellano, J. V. G.",
-   "Pfannerstill, E.",
-   "gromov, S.",
-   "Kumar, V.",
-   "Pozzer, A.",
-   "Wolff, S.",
-   "Tsokankunku, A.",
-   "Soergel, M.",
-   "Sá, M.",
-   "de Araujo, A.",
-   "Ditas, F.",
-   "Pöhlker, C.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
  },
  {
   "doi": "10.5194/acp-22-4969-2022",
@@ -2861,97 +1489,6 @@
   "volume": "15",
   "issue": "6",
   "pages": "2673-2710"
- },
- {
-  "doi": "10.5194/acp-2022-89-supplement",
-  "title": "Supplementary material to \"Distribution of hydrogen peroxide over Europe during the BLUESKY aircraft campaign\"",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2022-89-supplement",
-  "authors": [
-   "Hamryszczak, Z. T.",
-   "Pozzer, A.",
-   "Obersteiner, F.",
-   "Bohn, B.",
-   "Steil, B.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/acp-2022-580-supplement",
-  "title": "Supplementary material to \"Formaldehyde and hydroperoxide distribution around the Arabian Peninsula – evaluation of EMAC model results with ship-based measurements\"",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2022-580-supplement",
-  "authors": [
-   "Dienhart, D.",
-   "Brendel, B.",
-   "Crowley, J. N.",
-   "Eger, P. G.",
-   "Harder, H.",
-   "Martinez, M.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Schuladen, J.",
-   "Tauer, S.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/acp-2022-693-supplement",
-  "title": "Supplementary material to \"Hydrogen peroxide in the upper tropical troposphere over the Atlantic Ocean and western Africa during the CAFE-Africa aircraft campaign\"",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2022-693-supplement",
-  "authors": [
-   "Hamryszczak, Z.",
-   "Dienhart, D.",
-   "Brendel, B.",
-   "Rohloff, R.",
-   "Marno, D.",
-   "Martinez, M.",
-   "Harder, H.",
-   "Pozzer, A.",
-   "Bohn, B.",
-   "Zöger, M.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/acp-2021-1074-supplement",
-  "title": "Supplementary material to \"Kinetics of OH + SO2 + M: Temperature-dependent rate coefficients in the fall-off regime and the influence of water vapour\"",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-1074-supplement",
-  "authors": [
-   "Sun, W.",
-   "Berasategui, M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Crowley, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2022-177-supplement",
-  "title": "Supplementary material to \"The effect of ash, water vapor, and heterogeneous chemistry on the evolution of a Pinatubo-size volcanic cloud\"",
-  "journal": null,
-  "year": "2022",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2022-177-supplement",
-  "authors": [
-   "Abdelkader, M.",
-   "Stenchikov, G.",
-   "Pozzer, A.",
-   "Tost, H.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.1038/s41586-022-04605-4",
@@ -3103,17 +1640,6 @@
   "pages": "e2020JD034115"
  },
  {
-  "doi": "10.5194/gc-2021-14",
-  "title": "About right: references in Open Access EGU journals",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gc-2021-14",
-  "authors": [
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/gc-4-453-2021",
   "title": "About right: references in open-access EGU (European Geosciences Union) journals",
   "journal": "Geoscience Communication",
@@ -3143,29 +1669,6 @@
   "volume": "15",
   "issue": "6",
   "pages": "645-651"
- },
- {
-  "doi": "10.5194/acp-2021-52",
-  "title": "Central role of nitric oxide in ozone production in the upper tropical troposphere over the Atlantic Ocean and West Africa",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-52",
-  "authors": [
-   "Tadic, I.",
-   "Nussbaumer, C.",
-   "Bohn, B.",
-   "Harder, H.",
-   "Marno, D.",
-   "Martinez, M.",
-   "Obersteiner, F.",
-   "Parchatka, U.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Zöger, M.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
  },
  {
   "doi": "10.5194/acp-21-8195-2021",
@@ -3235,25 +1738,6 @@
   "pages": "1427-1443"
  },
  {
-  "doi": "10.5194/egusphere-egu21-4989",
-  "title": "Evaluation of a high resolution regional atmospheric chemistry model using MAX-DOAS and in situ NO2 measurements",
-  "journal": null,
-  "year": "2021",
-  "type": "other",
-  "url": "https://doi.org/10.5194/egusphere-egu21-4989",
-  "authors": [
-   "Kumar, V.",
-   "Remmers, J.",
-   "Beirle, S.",
-   "Kerkweg, A.",
-   "Lelieveld, J.",
-   "Mertens, M.",
-   "Pozzer, A.",
-   "Steil, B.",
-   "Wagner, T."
-  ]
- },
- {
   "doi": "10.5194/amt-14-5241-2021",
   "title": "Evaluation of the coupled high-resolution atmospheric chemistry model system MECO(n) using in situ and MAX-DOAS NO2 measurements",
   "journal": "Atmospheric Measurement Techniques",
@@ -3300,20 +1784,6 @@
   "pages": "035020"
  },
  {
-  "doi": "10.5194/essd-2021-246",
-  "title": "Global atmospheric ethane, propane and methane trends (2006–2016)",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/essd-2021-246",
-  "authors": [
-   "Li, M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
- },
- {
   "doi": "10.5194/acp-21-14983-2021",
   "title": "How alkaline compounds control atmospheric aerosol particle acidity",
   "journal": "Atmospheric Chemistry and Physics",
@@ -3329,21 +1799,6 @@
   "volume": "21",
   "issue": "19",
   "pages": "14983-15001"
- },
- {
-  "doi": "10.5194/acp-2021-55",
-  "title": "Impact of non-ideality on reconstructing spatial and temporal variations of aerosol acidity with multiphase buffer theory",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-55",
-  "authors": [
-   "Zheng, G.",
-   "Su, H.",
-   "Wang, S.",
-   "Pozzer, A.",
-   "Cheng, Y."
-  ]
  },
  {
   "doi": "10.5194/acp-21-14333-2021",
@@ -3456,122 +1911,6 @@
   "pages": "e2021GH000532"
  },
  {
-  "doi": "10.5194/acp-2021-52-supplement",
-  "title": "Supplementary material to \"Central role of nitric oxide in ozone production in the upper tropical troposphere over the Atlantic Ocean and West Africa\"",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-52-supplement",
-  "authors": [
-   "Tadic, I.",
-   "Nussbaumer, C.",
-   "Bohn, B.",
-   "Harder, H.",
-   "Marno, D.",
-   "Martinez, M.",
-   "Obersteiner, F.",
-   "Parchatka, U.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Zöger, M.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/essd-2021-246-supplement",
-  "title": "Supplementary material to \"Global atmospheric ethane, propane and methane trends (2006–2016)\"",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/essd-2021-246-supplement",
-  "authors": [
-   "Li, M.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2021-55-supplement",
-  "title": "Supplementary material to \"Impact of non-ideality on reconstructing spatial and temporal variations of aerosol acidity with multiphase buffer theory\"",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-55-supplement",
-  "authors": [
-   "Zheng, G.",
-   "Su, H.",
-   "Wang, S.",
-   "Pozzer, A.",
-   "Cheng, Y."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2021-295-supplement",
-  "title": "Supplementary material to \"Simulation of organics in the atmosphere: evaluation of EMACv2.54 with the Mainz Organic Mechanism (MOM) coupled to the ORACLE (v1.0) submodel\"",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2021-295-supplement",
-  "authors": [
-   "Pozzer, A.",
-   "Reifenberg, S.",
-   "Kumar, V.",
-   "Franco, B.",
-   "Taraborrelli, D.",
-   "Gromov, S.",
-   "Ehrhart, S.",
-   "Jöckel, P.",
-   "Sander, R.",
-   "Fall, V.",
-   "Rosanka, S.",
-   "Karydis, V.",
-   "Akritidis, D.",
-   "Emmerichs, T.",
-   "Crippa, M.",
-   "Guizzardi, D.",
-   "Kaiser, J. W.",
-   "Clarisse, L.",
-   "Kiendler-Scharr, A.",
-   "Tost, H.",
-   "Tsimpidi, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2021-1028-supplement",
-  "title": "Supplementary material to \"Tropospheric ozone production and chemical regime analysis during the COVID-19 lockdown over Europe\"",
-  "journal": null,
-  "year": "2021",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2021-1028-supplement",
-  "authors": [
-   "Nussbaumer, C. M.",
-   "Pozzer, A.",
-   "Tadic, I.",
-   "Röder, L.",
-   "Obersteiner, F.",
-   "Harder, H.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/egusphere-egu21-9292",
-  "title": "The impact of non-ideality on reconstructing spatial and temporal variations of aerosol acidity with multiphase buffer theory",
-  "journal": null,
-  "year": "2021",
-  "type": "other",
-  "url": "https://doi.org/10.5194/egusphere-egu21-9292",
-  "authors": [
-   "Cheng, Y.",
-   "Zheng, G.",
-   "Su, H.",
-   "Wang, S.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/acp-21-11257-2021",
   "title": "The impact of organic pollutants from Indonesian peatland fires on the tropospheric and lower stratospheric composition",
   "journal": "Atmospheric Chemistry and Physics",
@@ -3590,23 +1929,6 @@
   "volume": "21",
   "issue": "14",
   "pages": "11257-11288"
- },
- {
-  "doi": "10.5194/acp-2021-584",
-  "title": "The influence of weather-driven processes on tropospheric ozone",
-  "journal": null,
-  "year": "2021",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2021-584",
-  "authors": [
-   "Emmerichs, T.",
-   "Franco, B.",
-   "Wespes, C.",
-   "Kumar, V.",
-   "Pozzer, A.",
-   "Rosanka, S.",
-   "Taraborrelli, D."
-  ]
  },
  {
   "doi": "10.1038/s41586-021-03462-x",
@@ -3720,27 +2042,6 @@
   "pages": "117672"
  },
  {
-  "doi": "10.5194/egusphere-egu2020-13607",
-  "title": "Aircraft measurements of nitrous acid in excess of model predictions in the boundary layer and free troposphere",
-  "journal": null,
-  "year": "2020",
-  "type": "other",
-  "url": "https://doi.org/10.5194/egusphere-egu2020-13607",
-  "authors": [
-   "Schreiner, B.",
-   "Pfeilsticker, K.",
-   "Kluge, F.",
-   "Rotermund, M.",
-   "Zahn, A.",
-   "Ziereis, H.",
-   "Bohn, B.",
-   "Schneider, J.",
-   "Kaiser, K.",
-   "Pozzer, A.",
-   "Mertens, M."
-  ]
- },
- {
   "doi": "10.1088/1748-9326/ab8334",
   "title": "Changing risk factors that contribute to premature mortality from ambient air pollution between 2000 and 2015",
   "journal": "Environmental Research Letters",
@@ -3776,20 +2077,6 @@
   "volume": "4",
   "issue": "2",
   "pages": "321-327"
- },
- {
-  "doi": "10.5194/acp-2020-1222",
-  "title": "How alkaline compounds control atmospheric aerosol acidity",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2020-1222",
-  "authors": [
-   "Karydis, V. A.",
-   "Tsimpidi, A. P.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.5194/acp-20-12655-2020",
@@ -3833,23 +2120,6 @@
   "volume": "54",
   "issue": "19",
   "pages": "12423-12433"
- },
- {
-  "doi": "10.5194/egusphere-egu2020-5114",
-  "title": "Impacts of monocyclic aromatics on regional and global tropospheric gas-phase chemistry",
-  "journal": null,
-  "year": "2020",
-  "type": "other",
-  "url": "https://doi.org/10.5194/egusphere-egu2020-5114",
-  "authors": [
-   "Sander, R.",
-   "Cabrera-Perez, D.",
-   "Bacer, S.",
-   "Gromov, S.",
-   "Lelieveld, J.",
-   "Taraborrelli, D.",
-   "Pozzer, A."
-  ]
  },
  {
   "doi": "10.1093/cvr/cvaa130",
@@ -3919,30 +2189,6 @@
   "issue": "7",
   "pages": "1334-1334",
   "authors": []
- },
- {
-  "doi": "10.5194/acp-2020-135",
-  "title": "Measurements of carbonyl compounds around the Arabian Peninsula indicate large missing sources of acetaldehyde",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2020-135",
-  "authors": [
-   "Wang, N.",
-   "Edtbauer, A.",
-   "Stönner, C.",
-   "Pozzer, A.",
-   "Bourtsoukidis, E.",
-   "Ernle, L.",
-   "Dienhart, D.",
-   "Hottmann, B.",
-   "Fischer, H.",
-   "Schuladen, J.",
-   "Crowley, J. N.",
-   "Paris, J. D.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
  },
  {
   "doi": "10.5194/acp-20-10807-2020",
@@ -4089,90 +2335,6 @@
   "volume": "116",
   "issue": "14",
   "pages": "2247-2253"
- },
- {
-  "doi": "10.5194/acp-2020-520-ec1",
-  "title": "review of anonymous referee #2",
-  "journal": null,
-  "year": "2020",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2020-520-EC1",
-  "authors": [],
-  "volume": null,
-  "issue": null,
-  "pages": null
- },
- {
-  "doi": "10.5194/acp-2020-365-supplement",
-  "title": "Supplementary material to \"Cold cloud microphysical process rates in a global chemistry-climate model\"",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2020-365-supplement",
-  "authors": [
-   "Bacer, S.",
-   "Sullivan, S. C.",
-   "Tost, H.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2020-12-supplement",
-  "title": "Supplementary material to \"Effects of spatial resolution on WRF v3.8.1 simulated meteorology over the central Himalaya\"",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2020-12-supplement",
-  "authors": [
-   "Singh, J.",
-   "Singh, N.",
-   "Ojha, N.",
-   "Sharma, A.",
-   "Pozzer, A.",
-   "Kiran Kumar, N.",
-   "Rajeev, K.",
-   "Gunthe, S. S.",
-   "Kotamarthi, V. R."
-  ]
- },
- {
-  "doi": "10.5194/acp-2020-1222-supplement",
-  "title": "Supplementary material to \"How alkaline compounds control atmospheric aerosol acidity\"",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2020-1222-supplement",
-  "authors": [
-   "Karydis, V. A.",
-   "Tsimpidi, A. P.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2020-135-supplement",
-  "title": "Supplementary material to \"Measurements of carbonyl compounds around the Arabian Peninsula indicate large missing sources of acetaldehyde\"",
-  "journal": null,
-  "year": "2020",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2020-135-supplement",
-  "authors": [
-   "Wang, N.",
-   "Edtbauer, A.",
-   "Stönner, C.",
-   "Pozzer, A.",
-   "Bourtsoukidis, E.",
-   "Ernle, L.",
-   "Dienhart, D.",
-   "Hottmann, B.",
-   "Fischer, H.",
-   "Schuladen, J.",
-   "Crowley, J. N.",
-   "Paris, J. D.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
  },
  {
   "doi": "10.1038/s41467-020-14375-0",
@@ -4336,25 +2498,6 @@
   "pages": "279-290"
  },
  {
-  "doi": "10.5194/acp-2019-251",
-  "title": "Global modeling of fungal spores with the EMAC chemistryclimate model: uncertainties in emission parametrizations and observations",
-  "journal": null,
-  "year": "2019",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2019-251",
-  "authors": [
-   "Tanarhte, M.",
-   "Bacer, S.",
-   "Burrows, S. M.",
-   "Huffman, J. A.",
-   "Pierce, K. M.",
-   "Pozzer, A.",
-   "Sarda-Estève, R.",
-   "Savage, N. J.",
-   "Lelieveld, J."
-  ]
- },
- {
   "doi": "10.5194/gmd-12-111-2019",
   "title": "Global tropospheric effects of aromatic chemistry with the SAPRC-11 mechanism implemented in GEOS-Chem version 9-02",
   "journal": "Geoscientific Model Development",
@@ -4399,22 +2542,6 @@
   "volume": "19",
   "issue": "14",
   "pages": "9253-9268"
- },
- {
-  "doi": "10.5194/acp-2019-1103",
-  "title": "Kinetics of the OH + NO2 reaction: Effect of water vapour and new parameterisation for global modelling",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-1103",
-  "authors": [
-   "Amedro, D.",
-   "Berasategui, M.",
-   "Bunkan, A. J. C.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Crowley, J. N."
-  ]
  },
  {
   "doi": "10.1016/j.apr.2018.11.012",
@@ -4464,32 +2591,6 @@
   "pages": "11587-11612"
  },
  {
-  "doi": "10.5194/acp-2019-1031",
-  "title": "Net ozone production and its relationship to NOx and VOCs in the marine boundary layer around the Arabian Peninsula",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-1031",
-  "authors": [
-   "Tadic, I.",
-   "Crowley, J. N.",
-   "Dienhart, D.",
-   "Eger, P.",
-   "Harder, H.",
-   "Hottmann, B.",
-   "Martinez, M.",
-   "Parchatka, U.",
-   "Paris, J. D.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Schuladen, J.",
-   "Shenolikar, J.",
-   "Tauer, S.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
   "doi": "10.5194/acp-19-7209-2019",
   "title": "Non-methane hydrocarbon (C2–C8) sources and sinks around the Arabian Peninsula",
   "journal": "Atmospheric Chemistry and Physics",
@@ -4525,30 +2626,6 @@
   "volume": "19",
   "issue": "22",
   "pages": "14387-14401"
- },
- {
-  "doi": "10.5194/gmd-2018-331",
-  "title": "Quantifying uncertainties due to chemistry modeling – evaluation of tropospheric composition simulations in the CAMS model",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-331",
-  "authors": [
-   "Huijnen, V.",
-   "Pozzer, A.",
-   "Arteta, J.",
-   "Brasseur, G.",
-   "Bouarar, I.",
-   "Chabrillat, S.",
-   "Christophe, Y.",
-   "Doumbia, T.",
-   "Flemming, J.",
-   "Guth, J.",
-   "Josse, B.",
-   "Karydis, V. A.",
-   "Marécal, V.",
-   "Pelletier, S."
-  ]
  },
  {
   "doi": "10.5194/gmd-12-1725-2019",
@@ -4593,110 +2670,6 @@
   ],
   "volume": "1",
   "pages": "100008"
- },
- {
-  "doi": "10.5194/acp-2019-1103-supplement",
-  "title": "Supplementary material to \"Kinetics of the OH + NO2 reaction: Effect of water vapour and new parameterisation for global modelling\"",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-1103-supplement",
-  "authors": [
-   "Amedro, D.",
-   "Berasategui, M.",
-   "Bunkan, A. J. C.",
-   "Pozzer, A.",
-   "Lelieveld, J.",
-   "Crowley, J. N."
-  ]
- },
- {
-  "doi": "10.5194/acp-2019-556-supplement",
-  "title": "Supplementary material to \"Natural sea-salt emissions moderate the climate forcing of anthropogenic nitrate\"",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-556-supplement",
-  "authors": [
-   "Chen, Y.",
-   "Cheng, Y.",
-   "Ma, N.",
-   "Wei, C.",
-   "Ran, L.",
-   "Wolke, R.",
-   "Größ, J.",
-   "Wang, Q.",
-   "Pozzer, A.",
-   "Denier van der Gon, H. A. C.",
-   "Spindler, G.",
-   "Lelieveld, J.",
-   "Tegen, I.",
-   "Su, H.",
-   "Wiedensohler, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2019-1031-supplement",
-  "title": "Supplementary material to \"Net ozone production and its relationship to NOx and VOCs in the marine boundary layer around the Arabian Peninsula\"",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-1031-supplement",
-  "authors": [
-   "Tadic, I.",
-   "Crowley, J. N.",
-   "Dienhart, D.",
-   "Eger, P.",
-   "Harder, H.",
-   "Hottmann, B.",
-   "Martinez, M.",
-   "Parchatka, U.",
-   "Paris, J. D.",
-   "Pozzer, A.",
-   "Rohloff, R.",
-   "Schuladen, J.",
-   "Shenolikar, J.",
-   "Tauer, S.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/acp-2019-92-supplement",
-  "title": "Supplementary material to \"Non Methane Hydrocarbon (C2–C8) sources and sinks around the Arabian Peninsula\"",
-  "journal": null,
-  "year": "2019",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2019-92-supplement",
-  "authors": [
-   "Bourtsoukidis, E.",
-   "Ernle, L.",
-   "Crowley, J. N.",
-   "Lelieveld, J.",
-   "Paris, J. D.",
-   "Pozzer, A.",
-   "Walter, D.",
-   "Williams, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2019-251-supplement",
-  "title": "Supplementary material to &quot;Global modeling of fungal spores with the EMAC chemistryclimate model: uncertainties in emission parametrizations and observations&quot;",
-  "journal": null,
-  "year": "2019",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2019-251-supplement",
-  "authors": [
-   "Tanarhte, M.",
-   "Bacer, S.",
-   "Burrows, S. M.",
-   "Huffman, J. A.",
-   "Pierce, K. M.",
-   "Pozzer, A.",
-   "Sarda-Estève, R.",
-   "Savage, N. J.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.5194/gmd-12-1365-2019",
@@ -4841,43 +2814,6 @@
   "pages": "1304-1316"
  },
  {
-  "doi": "10.5194/acp-2018-361",
-  "title": "Global modeling of primary biological particle concentrations with the EMAC chemistry-climate model",
-  "journal": null,
-  "year": "2018",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2018-361",
-  "authors": [
-   "Tanarhte, M.",
-   "Bacer, S.",
-   "Burrows, S. M.",
-   "Huffman, J. A.",
-   "Pierce, K. M.",
-   "Pozzer, A.",
-   "Sarda-Estève, R.",
-   "Savage, N. J.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2018-196",
-  "title": "Global tropospheric effects of aromatic chemistry with the SAPRC-11 mechanism implemented in GEOS-Chem",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-196",
-  "authors": [
-   "Yan, Y.",
-   "Cabrera-Perez, D.",
-   "Lin, J.",
-   "Pozzer, A.",
-   "Hu, L.",
-   "Millet, D. B.",
-   "Porter, W. C.",
-   "Lelieveld, J."
-  ]
- },
- {
   "doi": "10.5194/gmd-11-4021-2018",
   "title": "Implementation of a comprehensive ice crystal formation parameterization for cirrus and mixed-phase clouds in the EMAC model (based on MESSy 2.53)",
   "journal": "Geoscientific Model Development",
@@ -4899,43 +2835,6 @@
   "volume": "11",
   "issue": "10",
   "pages": "4021-4041"
- },
- {
-  "doi": "10.5194/gmd-2018-62",
-  "title": "Implementation of a comprehensive ice crystal formation parameterization for cirrus and mixed-phase clouds into the EMAC model (based on MESSy 2.53)",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-62",
-  "authors": [
-   "Bacer, S.",
-   "Sullivan, S. C.",
-   "Karydis, V. A.",
-   "Barahona, D.",
-   "Krämer, M.",
-   "Nenes, A.",
-   "Tost, H.",
-   "Tsimpidi, A. P.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-1212",
-  "title": "Model simulations of atmospheric methane and their evaluation using AGAGE/NOAA surface- and IAGOS-CARIBIC aircraft observations, 1997–2014",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-1212",
-  "authors": [
-   "Zimmermann, P. H.",
-   "Brenninkmeijer, C. A. M.",
-   "Pozzer, A.",
-   "Jöckel, P.",
-   "Zahn, A.",
-   "Houweling, S.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.5194/gmd-11-3369-2018",
@@ -5041,132 +2940,6 @@
   "volume": "9",
   "issue": "1",
   "pages": "2226"
- },
- {
-  "doi": "10.5194/gmd-2018-196-supplement",
-  "title": "Supplementary material to \"Global tropospheric effects of aromatic chemistry with the SAPRC-11 mechanism implemented in GEOS-Chem\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-196-supplement",
-  "authors": [
-   "Yan, Y.",
-   "Cabrera-Perez, D.",
-   "Lin, J.",
-   "Pozzer, A.",
-   "Hu, L.",
-   "Millet, D. B.",
-   "Porter, W. C.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2018-62-supplement",
-  "title": "Supplementary material to \"Implementation of a comprehensive ice crystal formation parameterization for cirrus and mixed-phase clouds into the EMAC model (based on MESSy 2.53)\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-62-supplement",
-  "authors": [
-   "Bacer, S.",
-   "Sullivan, S. C.",
-   "Karydis, V. A.",
-   "Barahona, D.",
-   "Krämer, M.",
-   "Nenes, A.",
-   "Tost, H.",
-   "Tsimpidi, A. P.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2018-1031-supplement",
-  "title": "Supplementary material to \"Influence of Arctic Stratospheric Ozone on Surface Climate in CCMI models\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2018-1031-supplement",
-  "authors": [
-   "Harari, O.",
-   "Garfinkel, C. I.",
-   "Morgenstern, O.",
-   "Zeng, G.",
-   "Tilmes, S.",
-   "Kinnison, D.",
-   "Deushi, M.",
-   "Jöckel, P.",
-   "Pozzer, A.",
-   "O'Connor, F. M."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-1212-supplement",
-  "title": "Supplementary material to \"Model simulations of atmospheric methane and their evaluation using AGAGE/NOAA surface- and IAGOS-CARIBIC aircraft observations, 1997–2014\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-1212-supplement",
-  "authors": [
-   "Zimmermann, P. H.",
-   "Brenninkmeijer, C. A. M.",
-   "Pozzer, A.",
-   "Jöckel, P.",
-   "Zahn, A.",
-   "Houweling, S.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2018-171-supplement",
-  "title": "Supplementary material to \"Two new submodels for the Modular Earth Submodel System (MESSy): New Aerosol Nucleation (NAN) and small ions (IONS) version 1.0\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2018-171-supplement",
-  "authors": [
-   "Ehrhart, S.",
-   "Dunne, E. M.",
-   "Manninen, H. E.",
-   "Nieminen, T.",
-   "Lelieveld, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2018-926-supplement",
-  "title": "Supplementary material to \"Upper tropospheric CH4 and CO affected by the South Asian summer monsoon during OMO\"",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2018-926-supplement",
-  "authors": [
-   "Tomsche, L.",
-   "Pozzer, A.",
-   "Ojha, N.",
-   "Parchatka, U.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
- },
- {
-  "doi": "10.5194/acp-2018-361-supplement",
-  "title": "Supplementary material to &quot;Global modeling of primary biological particle concentrations with the EMAC chemistry-climate model&quot;",
-  "journal": null,
-  "year": "2018",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2018-361-supplement",
-  "authors": [
-   "Tanarhte, M.",
-   "Bacer, S.",
-   "Burrows, S. M.",
-   "Huffman, J. A.",
-   "Pierce, K. M.",
-   "Pozzer, A.",
-   "Sarda-Estève, R.",
-   "Savage, N. J.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.5194/acp-18-2381-2018",
@@ -5290,22 +3063,6 @@
   "volume": "13",
   "issue": "6",
   "pages": "064029"
- },
- {
-  "doi": "10.5194/acp-2018-926",
-  "title": "Upper tropospheric CH4 and CO affected by the South Asian summer monsoon during OMO",
-  "journal": null,
-  "year": "2018",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2018-926",
-  "authors": [
-   "Tomsche, L.",
-   "Pozzer, A.",
-   "Ojha, N.",
-   "Parchatka, U.",
-   "Lelieveld, J.",
-   "Fischer, H."
-  ]
  },
  {
   "doi": "10.1021/acs.est.7b04417",
@@ -5434,21 +3191,6 @@
   "pages": "5601-5621"
  },
  {
-  "doi": "10.5194/acp-2017-928",
-  "title": "Global impact of monocyclic aromatics on tropospheric composition",
-  "journal": null,
-  "year": "2017",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2017-928",
-  "authors": [
-   "Cabrera-Perez, D.",
-   "Taraborrelli, D.",
-   "Lelieveld, J.",
-   "Hoffmann, T.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/acp-17-12813-2017",
   "title": "Impact of agricultural emission reductions on fine-particulate matter and public health",
   "journal": "Atmospheric Chemistry and Physics",
@@ -5521,45 +3263,6 @@
   "pages": "12911-12940"
  },
  {
-  "doi": "10.5194/acp-2017-390-ac1",
-  "title": "Response to Comments by Reviewer #1",
-  "journal": null,
-  "year": "2017",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2017-390-AC1",
-  "authors": [
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-390-ac2",
-  "title": "Response to Comments by Reviewer #2",
-  "journal": null,
-  "year": "2017",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2017-390-AC2",
-  "authors": [
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2017-160",
-  "title": "Revised mineral dust emissions in the atmospheric chemistry-climate model EMAC (based on MESSy 2.52)",
-  "journal": null,
-  "year": "2017",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2017-160",
-  "authors": [
-   "Klingmüller, K.",
-   "Metzger, S.",
-   "Abdelkader, M.",
-   "Karydis, V. A.",
-   "Stenchikov, G. L.",
-   "Pozzer, A.",
-   "Lelieveld, J."
-  ]
- },
- {
   "doi": "10.5194/acp-17-6743-2017",
   "title": "Secondary ozone peaks in the troposphere over the Himalayas",
   "journal": "Atmospheric Chemistry and Physics",
@@ -5597,88 +3300,6 @@
   "volume": "17",
   "issue": "6",
   "pages": "3799-3821"
- },
- {
-  "doi": "10.5194/acp-2017-1077-supplement",
-  "title": "Supplementary material to \"Analysis of European ozone trends in the period 1995–2014\"",
-  "journal": null,
-  "year": "2017",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-1077-supplement",
-  "authors": [
-   "Yan, Y.",
-   "Pozzer, A.",
-   "Ojha, N.",
-   "Lin, J.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-49-supplement",
-  "title": "Supplementary material to \"Atmospheric Chemistry, Sources, and Sinks of Carbon Suboxide, C3O2\"",
-  "journal": null,
-  "year": "2017",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-49-supplement",
-  "authors": [
-   "Keßel, S.",
-   "Cabrera-Perez, D.",
-   "Horowitz, A.",
-   "Veres, P. R.",
-   "Sander, R.",
-   "Taraborrelli, D.",
-   "Tucceri, M.",
-   "Crowley, J.",
-   "Pozzer, A.",
-   "Vereecken, L.",
-   "Lelieveld, J.",
-   "Williams, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-390-supplement",
-  "title": "Supplementary material to \"Impact of agricultural emission reductions on fine particulate matter and public health\"",
-  "journal": null,
-  "year": "2017",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-390-supplement",
-  "authors": [
-   "Pozzer, A.",
-   "Tsimpidi, A. P.",
-   "Karydis, V. A.",
-   "de Meij, A.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-991-supplement",
-  "title": "Supplementary material to \"Temperature (208–318 K) and pressure (18–696 Torr) dependent rate coefficients for the reaction between OH and HNO3\"",
-  "journal": null,
-  "year": "2017",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2017-991-supplement",
-  "authors": [
-   "Dulitz, K.",
-   "Amedro, D.",
-   "Dillon, T. J.",
-   "Pozzer, A.",
-   "Crowley, J. N."
-  ]
- },
- {
-  "doi": "10.5194/acp-2017-928-supplement",
-  "title": "Supplementary material to &quot;Global impact of monocyclic aromatics on tropospheric composition&quot;",
-  "journal": null,
-  "year": "2017",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acp-2017-928-supplement",
-  "authors": [
-   "Cabrera-Perez, D.",
-   "Taraborrelli, D.",
-   "Lelieveld, J.",
-   "Hoffmann, T.",
-   "Pozzer, A."
-  ]
  },
  {
   "doi": "10.1007/978-3-319-35095-0_146",
@@ -5810,25 +3431,6 @@
   "pages": "10559-10572"
  },
  {
-  "doi": "10.5194/acp-2016-470",
-  "title": "Chemical aging of atmospheric mineral dust during transatlantic transport",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-470",
-  "authors": [
-   "Abdelkader, M.",
-   "Metzger, S.",
-   "Steil, B.",
-   "Klingmüller, K.",
-   "Tost, H.",
-   "Pozzer, A.",
-   "Stenchikov, G.",
-   "Barrie, L.",
-   "Lelieveld, J."
-  ]
- },
- {
   "doi": "10.5194/gmd-9-1153-2016",
   "title": "Earth System Chemistry integrated Modelling (ESCiMo) with the Modular Earth Submodel System (MESSy) version 2.51",
   "journal": "Geoscientific Model Development",
@@ -5956,31 +3558,6 @@
   "pages": "88"
  },
  {
-  "doi": "10.5194/acp-2016-778",
-  "title": "Oceanic emissions unlikely to account for the missing source of atmospheric carbonyl sulfide",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-778",
-  "authors": [
-   "Lennartz, S. T.",
-   "Marandino, C. A.",
-   "von Hobe, M.",
-   "Cortes, P.",
-   "Quack, B.",
-   "Simo, R.",
-   "Booge, D.",
-   "Pozzer, A.",
-   "Steinhoff, T.",
-   "Arevalo-Martinez, D. L.",
-   "Kloss, C.",
-   "Bracher, A.",
-   "Röttgers, R.",
-   "Atlas, E.",
-   "Krüger, K."
-  ]
- },
- {
   "doi": "10.5194/acp-16-14025-2016",
   "title": "On the role of tropopause folds in summertime tropospheric ozone over the eastern Mediterranean and the Middle East",
   "journal": "Atmospheric Chemistry and Physics",
@@ -6086,185 +3663,6 @@
   "volume": "9",
   "issue": "7",
   "pages": "490-495"
- },
- {
-  "doi": "10.5194/acp-2015-839-supplement",
-  "title": "Supplementary material to \"Aerosol optical depth trend over the Middle East\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2015-839-supplement",
-  "authors": [
-   "Klingmüller, K.",
-   "Pozzer, A.",
-   "Metzger, S.",
-   "Stenchikov, G.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-101-supplement",
-  "title": "Supplementary material to \"Boundary layer evolution over the central Himalayas from Radio Wind Profiler and Model Simulations\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-101-supplement",
-  "authors": [
-   "Singh, N.",
-   "Solanki, R.",
-   "Ojha, N.",
-   "Janssen, R. H. H.",
-   "Pozzer, A.",
-   "Dhaka, S. K."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-470-supplement",
-  "title": "Supplementary material to \"Chemical aging of atmospheric mineral dust during transatlantic transport\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-470-supplement",
-  "authors": [
-   "Abdelkader, M.",
-   "Metzger, S.",
-   "Steil, B.",
-   "Klingmüller, K.",
-   "Tost, H.",
-   "Pozzer, A.",
-   "Stenchikov, G.",
-   "Barrie, L.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acp-2015-996-supplement",
-  "title": "Supplementary material to \"Global atmospheric budget of simple monocyclic aromatic compounds\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2015-996-supplement",
-  "authors": [
-   "Cabrera-Perez, D.",
-   "Taraborrelli, D.",
-   "Sander, R.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-160-supplement",
-  "title": "Supplementary material to \"Global tropospheric hydroxyl distribution, budget and reactivity\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-160-supplement",
-  "authors": [
-   "Lelieveld, J.",
-   "Gromov, S.",
-   "Pozzer, A.",
-   "Taraborrelli, D."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-778-supplement",
-  "title": "Supplementary material to \"Oceanic emissions unlikely to account for the missing source of atmospheric carbonyl sulfide\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-778-supplement",
-  "authors": [
-   "Lennartz, S. T.",
-   "Marandino, C. A.",
-   "von Hobe, M.",
-   "Cortes, P.",
-   "Quack, B.",
-   "Simo, R.",
-   "Booge, D.",
-   "Pozzer, A.",
-   "Steinhoff, T.",
-   "Arevalo-Martinez, D. L.",
-   "Kloss, C.",
-   "Bracher, A.",
-   "Röttgers, R.",
-   "Atlas, E.",
-   "Krüger, K."
-  ]
- },
- {
-  "doi": "10.5194/gmd-2016-131-supplement",
-  "title": "Supplementary material to \"Ozone air quality simulations with WRF-Chem (v3.5.1) over Europe: Model evaluation and chemical mechanism comparison\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmd-2016-131-supplement",
-  "authors": [
-   "Mar, K. A.",
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Butler, T. M."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-399-supplement",
-  "title": "Supplementary material to \"Projection of North Atlantic Oscillation and its effect on tracer transport\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-399-supplement",
-  "authors": [
-   "Bacer, S.",
-   "Christoudias, T.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-908-supplement",
-  "title": "Supplementary material to \"Secondary ozone peaks in the troposphere over the Himalayas\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-908-supplement",
-  "authors": [
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Akritidis, D.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/amt-2015-405-supplement",
-  "title": "Supplementary material to \"The STRatospheric Estimation Algorithm from Mainz (STREAM): Estimating stratospheric NO2 from nadir-viewing satellites by weighted convolution\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/amt-2015-405-supplement",
-  "authors": [
-   "Beirle, S.",
-   "Hörmann, C.",
-   "Jöckel, P.",
-   "Penning de Vries, M.",
-   "Pozzer, A.",
-   "Sihler, H.",
-   "Valks, P.",
-   "Wagner, T."
-  ]
- },
- {
-  "doi": "10.5194/acp-2016-1083-supplement",
-  "title": "Supplementary material to \"WRF-Chem simulated surface ozone over South Asia during the pre-monsoon: Effects of emission inventories and chemical mechanisms\"",
-  "journal": null,
-  "year": "2016",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acp-2016-1083-supplement",
-  "authors": [
-   "Sharma, A.",
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Mar, K. A.",
-   "Beig, G.",
-   "Lelieveld, J.",
-   "Gunthe, S. S."
-  ]
  },
  {
   "doi": "10.5194/amt-9-2753-2016",
@@ -6382,100 +3780,22 @@
   "pages": "5715-5725"
  },
  {
-  "doi": "10.5194/acpd-15-33049-2015",
-  "title": "North Atlantic Oscillation model projections and influence on tracer transport",
-  "journal": null,
+  "doi": "10.5194/gmd-8-2435-2015",
+  "title": "Revision of the convective transport module CVTRANS 2.4 in the EMAC atmospheric chemistry-climate model",
+  "journal": "Geoscientific Model Development",
   "year": "2015",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acpd-15-33049-2015",
-  "authors": [
-   "Bacer, S.",
-   "Christoudias, T.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmdd-8-3117-2015",
-  "title": "Revision of the convective transport module CVTRANS 2.4 in the EMAC atmospheric chemistry–climate model",
-  "journal": null,
-  "year": "2015",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-8-3117-2015",
+  "type": "journal-article",
+  "url": "http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=ORCID&SrcApp=OrcidOrg&DestLinkType=FullRecord&DestApp=WOS_CPL&KeyUT=WOS:000360652200004&KeyUID=WOS:000360652200004",
   "authors": [
    "Ouwersloot, H. G.",
    "Pozzer, A.",
    "Steil, B.",
    "Tost, H.",
    "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/gmdd-8-8635-2015-supplement",
-  "title": "Supplementary material to \"Earth System Chemistry Integrated Modelling (ESCiMo) with the Modular Earth Submodel System (MESSy, version 2.51)\"",
-  "journal": null,
-  "year": "2015",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-8-8635-2015-supplement",
-  "authors": [
-   "Jöckel, P.",
-   "Tost, H.",
-   "Pozzer, A.",
-   "Kunze, M.",
-   "Kirner, O.",
-   "Brenninkmeijer, C. A. M.",
-   "Brinkop, S.",
-   "Cai, D. S.",
-   "Dyroff, C.",
-   "Eckstein, J.",
-   "Frank, F.",
-   "Garny, H.",
-   "Gottschaldt, K. D.",
-   "Graf, P.",
-   "Grewe, V.",
-   "Kerkweg, A.",
-   "Kern, B.",
-   "Matthes, S.",
-   "Mertens, M.",
-   "Meul, S.",
-   "Neumaier, M.",
-   "Nützel, M.",
-   "Oberländer-Hayn, S.",
-   "Ruhnke, R.",
-   "Runde, T.",
-   "Sander, R.",
-   "Scharffe, D.",
-   "Zahn, A."
-  ]
- },
- {
-  "doi": "10.5194/acpd-15-21133-2015-supplement",
-  "title": "Supplementary material to \"Ozone and carbon monoxide over India during the summer monsoon: regional emissions and transport\"",
-  "journal": null,
-  "year": "2015",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-15-21133-2015-supplement",
-  "authors": [
-   "Ojha, N.",
-   "Pozzer, A.",
-   "Rauthe-Schöch, A.",
-   "Baker, A. K.",
-   "Yoon, J.",
-   "Brenninkmeijer, C. A. M.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acpd-15-33049-2015-supplement",
-  "title": "Supplementary material to &quot;North Atlantic Oscillation model projections and influence on tracer transport&quot;",
-  "journal": null,
-  "year": "2015",
-  "type": "other",
-  "url": "https://doi.org/10.5194/acpd-15-33049-2015-supplement",
-  "authors": [
-   "Bacer, S.",
-   "Christoudias, T.",
-   "Pozzer, A."
-  ]
+  ],
+  "volume": "8",
+  "issue": "8",
+  "pages": "2435-2445"
  },
  {
   "doi": "10.1038/nature15371",
@@ -6515,47 +3835,19 @@
   "pages": "1167-1184"
  },
  {
-  "doi": "10.5194/acpd-14-30547-2014",
-  "title": "Hydrogen peroxide in the marine boundary layer over the southern Atlantic during the OOMPH cruise in March 2007",
-  "journal": null,
+  "doi": "10.5194/acp-14-10465-2014",
+  "title": "Model-simulated trend of surface carbon monoxide for the 2001-2010 decade",
+  "journal": "Atmospheric Chemistry and Physics",
   "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-14-30547-2014",
-  "authors": [
-   "Fischer, H.",
-   "Pozzer, A.",
-   "Schmitt, T.",
-   "Jöckel, P.",
-   "Klippel, T.",
-   "Taraborrelli, D.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acpd-14-28657-2014",
-  "title": "Long-term (2001–2012) fine particulate matter (PM2.5) and the impact on human health in Beijing, China",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-14-28657-2014",
-  "authors": [
-   "Zheng, S.",
-   "Pozzer, A.",
-   "Cao, C. X.",
-   "Lelieveld, J."
-  ]
- },
- {
-  "doi": "10.5194/acpd-14-12409-2014",
-  "title": "Model simulated trend of surface carbon monoxide for the 2001–2010 decade",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-14-12409-2014",
+  "type": "journal-article",
+  "url": "http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=ORCID&SrcApp=OrcidOrg&DestLinkType=FullRecord&DestApp=WOS_CPL&KeyUT=WOS:000344164800005&KeyUID=WOS:000344164800005",
   "authors": [
    "Yoon, J.",
    "Pozzer, A."
-  ]
+  ],
+  "volume": "14",
+  "issue": "19",
+  "pages": "10465-10482"
  },
  {
   "doi": "10.5194/acp-14-957-2014",
@@ -6590,21 +3882,6 @@
   "volume": "7",
   "issue": "6",
   "pages": "3153-3172"
- },
- {
-  "doi": "10.5194/gmdd-7-5465-2014",
-  "title": "ORACLE: a module for the description of ORganic Aerosol Composition and Evolution in the atmosphere",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-7-5465-2014",
-  "authors": [
-   "Tsimpidi, A. P.",
-   "Karydis, V. A.",
-   "Pozzer, A.",
-   "Pandis, S. N.",
-   "Lelieveld, J."
-  ]
  },
  {
   "doi": "10.5194/acp-14-1717-2014",
@@ -6653,62 +3930,6 @@
   "pages": "115-132"
  },
  {
-  "doi": "10.5194/gmdd-7-7197-2014-supplement",
-  "title": "Supplementary material to \"The implementation of a MiXed Layer model (MXL, v1.0) for the dynamics of the atmospheric boundary layer in the Modular Earth Submodel System (MESSy)\"",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-7-7197-2014-supplement",
-  "authors": [
-   "Janssen, R. H. H.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmdd-7-2501-2014-supplement",
-  "title": "Supplementary material to \"The photolysis module JVAL-13.99gmdd, compatible with the MESSy standard, and the JVal PreProcessor (JVPP)\"",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-7-2501-2014-supplement",
-  "authors": [
-   "Sander, R.",
-   "Jöckel, P.",
-   "Kirner, O.",
-   "Kunert, A. T.",
-   "Landgraf, J.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmdd-7-7197-2014",
-  "title": "The implementation of a MiXed Layer model (MXL, v1.0) for the dynamics of the atmospheric boundary layer in the Modular Earth Submodel System (MESSy)",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-7-7197-2014",
-  "authors": [
-   "Janssen, R. H. H.",
-   "Pozzer, A."
-  ]
- },
- {
-  "doi": "10.5194/gmdd-7-2501-2014",
-  "title": "The photolysis module JVAL-13.99gmdd, compatible with the MESSy standard, and the JVal PreProcessor (JVPP)",
-  "journal": null,
-  "year": "2014",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/gmdd-7-2501-2014",
-  "authors": [
-   "Sander, R.",
-   "Jöckel, P.",
-   "Kirner, O.",
-   "Kunert, A. T.",
-   "Landgraf, J.",
-   "Pozzer, A."
-  ]
- },
- {
   "doi": "10.5194/gmd-7-2653-2014",
   "title": "The photolysis module JVAL-14, compatible with the MESSy standard, and the JVal PreProcessor (JVPP)",
   "journal": "Geoscientific Model Development",
@@ -6726,29 +3947,6 @@
   "volume": "7",
   "issue": "6",
   "pages": "2653-2662"
- },
- {
-  "doi": "10.5194/acpd-13-11659-2013",
-  "title": "CO profiles from SCIAMACHY observations using cloud slicing and comparison with model simulations",
-  "journal": null,
-  "year": "2013",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-13-11659-2013",
-  "authors": [
-   "Liu, C.",
-   "Beirle, S.",
-   "Butler, T.",
-   "Hoor, P.",
-   "Frankenberg, C.",
-   "Jöckel, P.",
-   "Penning de Vries, M.",
-   "Platt, U.",
-   "Pozzer, A.",
-   "Lawrence, M. G.",
-   "Lelieveld, J.",
-   "Tost, H.",
-   "Wagner, T."
-  ]
  },
  {
   "doi": "10.1007/978-94-007-5577-2_20",
@@ -6769,18 +3967,21 @@
   "pages": "119-123"
  },
  {
-  "doi": "10.5194/acpd-13-7737-2013",
+  "doi": "10.5194/acp-13-7023-2013",
   "title": "Model calculated global, regional and megacity premature mortality due to air pollution",
-  "journal": null,
+  "journal": "Atmospheric Chemistry and Physics",
   "year": "2013",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-13-7737-2013",
+  "type": "journal-article",
+  "url": "http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=ORCID&SrcApp=OrcidOrg&DestLinkType=FullRecord&DestApp=WOS_CPL&KeyUT=WOS:000322448300019&KeyUID=WOS:000322448300019",
   "authors": [
    "Lelieveld, J.",
    "Barlas, C.",
    "Giannadaki, D.",
    "Pozzer, A."
-  ]
+  ],
+  "volume": "13",
+  "issue": "14",
+  "pages": "7023-7037"
  },
  {
   "doi": "10.1007/s10113-013-0444-4",
@@ -6803,35 +4004,12 @@
   "pages": "1937-1949"
  },
  {
-  "doi": "10.5194/acpd-13-11659-2013-supplement",
-  "title": "Supplementary material to \"CO profiles from SCIAMACHY observations using cloud slicing and comparison with model simulations\"",
-  "journal": null,
-  "year": "2013",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-13-11659-2013-supplement",
-  "authors": [
-   "Liu, C.",
-   "Beirle, S.",
-   "Butler, T.",
-   "Hoor, P.",
-   "Frankenberg, C.",
-   "Jöckel, P.",
-   "Penning de Vries, M.",
-   "Platt, U.",
-   "Pozzer, A.",
-   "Lawrence, M. G.",
-   "Lelieveld, J.",
-   "Tost, H.",
-   "Wagner, T."
-  ]
- },
- {
-  "doi": "10.5194/acpd-13-20319-2013",
+  "doi": "10.5194/acp-13-11307-2013",
   "title": "Technical Note: Temporal change in averaging kernels as a source of uncertainty in trend estimates of carbon monoxide retrieved from MOPITT",
-  "journal": null,
+  "journal": "Atmospheric Chemistry and Physics",
   "year": "2013",
-  "type": "preprint",
-  "url": "https://doi.org/10.5194/acpd-13-20319-2013",
+  "type": "journal-article",
+  "url": "http://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=ORCID&SrcApp=OrcidOrg&DestLinkType=FullRecord&DestApp=WOS_CPL&KeyUT=WOS:000327816400012&KeyUID=WOS:000327816400012",
   "authors": [
    "Yoon, J.",
    "Pozzer, A.",
@@ -6842,7 +4020,10 @@
    "Schloegl, S.",
    "Lelieveld, J.",
    "Worden, H. M."
-  ]
+  ],
+  "volume": "13",
+  "issue": "22",
+  "pages": "11307-11316"
  },
  {
   "doi": "10.5194/acp-12-481-2012",
