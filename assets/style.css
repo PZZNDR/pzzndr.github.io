@@ -114,6 +114,11 @@ ul.plain li:last-child{border-bottom:0}
 .yr{display:inline-block;min-width:96px;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.9rem}
 
 /* ---------- publications ---------- */
+.ids{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.id{display:flex;flex-direction:column;gap:2px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--text);transition:border-color .15s}
+.id:hover{border-color:var(--accent);text-decoration:none}
+.id .k{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.id .v{font-family:ui-monospace,Menlo,monospace;font-size:.95rem;color:var(--accent)}
 .pubbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:18px}
 .pubbar input{flex:1;min-width:220px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
 #pubs{list-style:none;margin:0;padding:0}
