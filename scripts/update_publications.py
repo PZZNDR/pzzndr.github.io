@@ -134,12 +134,12 @@ def fmt_authors(authors):
 
 
 def entry_html(p):
-    title = html.escape(re.sub(r"<[^>]+>", "", p["title"]))   # strip MathML/HTML from titles
+    title = html.escape(html.unescape(re.sub(r"<[^>]+>", "", p["title"])))   # strip MathML/HTML from titles
     link = f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("url")
     t = f'<a href="{html.escape(link)}">{title}</a>' if link else title
     src = []
     if p.get("journal"):
-        src.append(f"<em>{html.escape(p['journal'])}</em>")
+        src.append(f"<em>{html.escape(html.unescape(p['journal']))}</em>")
     vol = p.get("volume") or ""
     if p.get("issue"):
         vol += f"({p['issue']})"
@@ -149,11 +149,12 @@ def entry_html(p):
         src.append(html.escape(p["pages"]))
     label = TYPE_LABELS.get(p.get("type"), None)
     badge = f' <span class="ptype">{label}</span>' if label else ""
-    doi = f' · doi:{html.escape(p["doi"])}' if p.get("doi") else ""
+    if p.get("doi"):
+        src.append(f'doi:{html.escape(p["doi"])}')
     return ("      <li>"
             f'<div class="t">{t}{badge}</div>'
             + (f'<div class="a">{fmt_authors(p.get("authors"))}</div>' if p.get("authors") else "")
-            + f'<div class="j">{", ".join(src)}{doi}</div>'
+            + f'<div class="j">{", ".join(src)}</div>'
             "</li>")
 
 

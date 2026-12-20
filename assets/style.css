@@ -139,3 +139,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .pubyear .a strong{color:var(--text)}
 .pubyear .j{color:var(--muted);font-size:.88rem}
 .ptype{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:999px;vertical-align:2px;margin-left:4px}
+
+/* scientific figures: show whole figure, no cropping */
+figure.pic.fig img{object-fit:contain;background:#fff;padding:10px;aspect-ratio:auto;max-height:420px}
+.tile .img img.fig{object-fit:contain;background:#fff;padding:6px}
+figure.pic figcaption a{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
