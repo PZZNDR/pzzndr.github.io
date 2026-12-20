@@ -114,7 +114,7 @@ ul.plain li:last-child{border-bottom:0}
 .yr{display:inline-block;min-width:96px;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.9rem}
 
 /* ---------- publications ---------- */
-.ids{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.ids{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(175px,1fr))}
 .id{display:flex;flex-direction:column;gap:2px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--text);transition:border-color .15s}
 .id:hover{border-color:var(--accent);text-decoration:none}
 .id .k{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
