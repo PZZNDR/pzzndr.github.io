@@ -4,11 +4,11 @@
    full-width colour bands on the home page.
    ========================================================================== */
 :root{
-  --paper:#f4eee6; --paper-2:#ece3d7; --surface:#fbf8f3;
-  --ink:#1e1d1b; --muted:#625c54; --line:#dcd2c5;
-  --red:#d4553a; --red-dark:#b8452d;
-  --sage:#879e9c; --charcoal:#1f1e1c; --mustard:#b8973a;
-  --grid:rgba(70,55,40,.07);
+  --paper:#e8dfd2; --paper-2:#ddd2c3; --surface:#f3eee6;
+  --ink:#1b1a18; --muted:#57514a; --line:#cdc0ae;
+  --red:#c44c32; --red-dark:#a83f28;
+  --sage:#728888; --charcoal:#1b1a18; --mustard:#b08f33;
+  --grid:rgba(70,55,40,.08);
   --serif:'Lora',Georgia,'Times New Roman',serif;
   --sans:'Archivo','Helvetica Neue',Arial,sans-serif;
   --max:1120px;
@@ -22,6 +22,7 @@ body{margin:0;color:var(--ink);font:17px/1.7 var(--serif);-webkit-font-smoothing
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
   background-size:44px 44px}
 img{max-width:100%;display:block}
+body.home{background-image:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 .muted{color:var(--muted)}
 
@@ -37,7 +38,7 @@ a:hover{color:var(--red)}
 .links .btn{margin-top:0}
 
 /* ---------- header ---------- */
-header.nav{position:sticky;top:0;z-index:20;background:rgba(244,238,230,.92);backdrop-filter:blur(6px)}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(232,223,210,.94);backdrop-filter:blur(6px)}
 header.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:16px;flex-wrap:wrap}
 .brand{font:500 1.35rem var(--sans);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;line-height:1.2}
 .brand:hover{color:var(--ink)}
@@ -116,7 +117,7 @@ section{padding:60px 0;border-top:1px solid var(--line)}
 /* red band: explore (polaroid cards) */
 .explore{text-align:center}
 .polaroids{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:36px}
-.polaroid{display:block;background:#fbf8f3;color:var(--ink);text-decoration:none;padding:10px 10px 14px;box-shadow:0 12px 26px rgba(0,0,0,.2);transition:transform .2s}
+.polaroid{display:block;background:#f3eee6;color:var(--ink);text-decoration:none;padding:10px 10px 14px;box-shadow:0 12px 26px rgba(0,0,0,.2);transition:transform .2s}
 .polaroid:nth-child(odd){transform:rotate(-2.5deg)}
 .polaroid:nth-child(even){transform:rotate(2deg)}
 .polaroid:hover{transform:rotate(0) translateY(-6px);color:var(--ink)}
