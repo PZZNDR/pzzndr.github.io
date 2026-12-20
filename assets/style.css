@@ -144,3 +144,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 figure.pic.fig img{object-fit:contain;background:#fff;padding:10px;aspect-ratio:auto;max-height:420px}
 .tile .img img.fig{object-fit:contain;background:#fff;padding:6px}
 figure.pic figcaption a{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
+
+/* institution logos */
+.card figure.logo{background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.card figure.logo img{width:auto;height:auto;max-width:62%;max-height:62%;object-fit:contain}
+.inline-logo{height:24px;width:auto;display:inline-block;vertical-align:-6px;margin-right:10px;border-radius:3px}
+.tl .where img{height:20px;width:auto;display:inline-block;vertical-align:-4px;margin-right:8px;border-radius:3px}

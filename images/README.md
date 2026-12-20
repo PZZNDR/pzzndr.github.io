@@ -1,6 +1,6 @@
 # Pictures
 
-Pictures in use (taken from the MPIC website, https://www.mpic.de/4493135/andrea-pozzer and group pages):
+Pictures in use: photos and figures from the MPIC website; institution logos (logo-*.png, tile-teaching.png) from Wikimedia Commons / Wikipedia.
 andrea.jpg, group-2025.jpg, wordcloud.jpg, model-scales.jpg, research-omo.jpg,
 research-mortality.png, research-ozone.jpg, research-nucleation.jpg
 
@@ -16,6 +16,3 @@ Still-empty picture slots (shown as a dashed placeholder until you add a file wi
 - images/teaching-1.jpg
 - images/teaching-2.jpg
 - images/teaching-3.jpg
-- images/teaching-cyi.jpg
-- images/teaching-ictp.jpg
-- images/tile-teaching.jpg
