@@ -3,7 +3,8 @@
 Update the publication list on publications.html.
 
 Sources, in order of priority:
-  1. publications.tex - my official publication list (LaTeX, \\item entries).
+  1. publications.tex - my official publication list (LaTeX, \\item entries), read from
+     ../cv/sections/publications.tex (outside the website, kept private; *.tex is git-ignored).
      Every entry is shown exactly as written there (authors, title, journal).
   2. ORCID public API - adds published works that are not (yet) in the .tex file.
      Preprints, discussion papers, conference abstracts, supplements and referee
@@ -42,7 +43,8 @@ MY_SURNAME = "Pozzer"          # highlighted in author lists
 MAX_AUTHORS = 12               # longer Crossref author lists are shortened with "et al."
 
 ROOT = Path(__file__).resolve().parent.parent
-TEX_CANDIDATES = [ROOT / "publications.tex", ROOT / "images" / "publications.tex"]
+# The official list is read from the CV folder, outside the website, so it is never published.
+TEX_CANDIDATES = [ROOT.parent / "cv" / "sections" / "publications.tex", ROOT / "publications.tex"]
 PAGE = ROOT / "publications.html"
 DATA = ROOT / "assets" / "publications.json"
 CACHE = ROOT / "assets" / "crossref_cache.json"
