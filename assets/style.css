@@ -47,6 +47,8 @@ section{padding:44px 0;border-top:1px solid var(--line)}
 .portrait .ph-empty{height:100%;border:0;border-radius:0}
 .role{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
 .role strong{color:var(--text);font-weight:600}
+.role .nw,.role .nb{white-space:nowrap}
+@media (max-width:480px){ .role .nw{white-space:normal} }
 .lead{max-width:60ch;margin:0 0 22px}
 .contact-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:6px;font-size:.96rem}
 .contact-list li{display:flex;gap:10px}
