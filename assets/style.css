@@ -192,3 +192,4 @@ ul.hobbies.two{grid-template-columns:1fr 1fr}
 .page-head.banner p.credit a,.photo-band p.credit a{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4)}
 .page-head.banner.map::before{background:linear-gradient(90deg,rgba(10,18,28,.88) 0%,rgba(10,18,28,.72) 55%,rgba(10,18,28,.35) 100%)}
 .photo-band.map::before{background:rgba(10,18,28,.72)}
+@media (max-width:760px){ .page-head.banner.map::before{background:rgba(10,18,28,.8)} }

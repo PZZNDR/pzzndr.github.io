@@ -6,5 +6,5 @@
   research-mortality.png, research-ozone.jpg, research-nucleation.jpg.
 - Institution logos (logo-*.png) from Wikimedia Commons / Wikipedia.
 - project-*.jpg: freely licensed images from Wikimedia Commons (CC / public domain) and NASA (public domain), credited on projects.html.
-- bg-research-*.jpg: figures from Pozzer et al., ACP 15, 5521 (2015) and ACP 17, 12813 (2017),
-  CC BY 3.0, credited on research.html. bg-research-pm25.jpg is adapted (cropped, ocean recoloured dark).
+- bg-research-*.jpg, bg-projects-*.jpg: figures from Pozzer et al., ACP 15, 5521 (2015) and ACP 17, 12813 (2017),
+  CC BY 3.0, credited on research.html and projects.html. bg-research-pm25.jpg and bg-projects-precip.jpg are adapted (cropped, ocean recoloured dark).
