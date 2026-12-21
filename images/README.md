@@ -1,6 +1,7 @@
 # Pictures
 
-- Own photos: photo-official.jpg, hobby-climbing.jpg (web copies; originals are git-ignored).
+- Own photos: photo-official.jpg, hobby-climbing.jpg, hobby-skiing.jpg, bg-mountains.jpg, bg-taunus.jpg
+  (web copies, EXIF stripped; originals Pozzer_sci.jpg, Mountains_snow.jpg, Neve_Taunus.JPG).
 - From the MPIC website: andrea.jpg, wordcloud.jpg, model-scales.jpg, research-omo.jpg,
   research-mortality.png, research-ozone.jpg, research-nucleation.jpg.
 - Institution logos (logo-*.png) from Wikimedia Commons / Wikipedia.
