@@ -1,6 +1,14 @@
 [
  {
   "origin": "tex",
+  "authors_text": "Kohl, M., Brühl, C., Tost, H., Xenofontos, C., Christoudias, T., Gromov, S., Appel, O., Borrmann, S., Bourassa, A., Campuzano-Jost, P., Cheng, Y., Eppers, O., Froyd, K. D., Holanda, B. A., Jimenez, J. L., Jöckel, P., Joppe, P., Kaiser, K., Katich, J. M., Klingmüller, K., Köllner, F., Kupc, A., Martin, A., Pöhlker, C., Pöhlker, M. L., Pöschl, U., Rieger, L., Ruhl, S., Schill, G. P., Schneider, J., Schulz, C., Schwarz, J. P., Tsimpidi, A. P., Vella, R., Williamson, C. J., Yang, Y., Zawada, D., Lelieveld, J., and Pozzer, A.",
+  "title": "Global atmospheric aerosol distributions and chemical composition from the Earth's surface to the stratosphere",
+  "source": "Atmos. Chem. Phys., 26, 18217-18260",
+  "year": "2026",
+  "doi": "10.5194/acp-26-18217-2026"
+ },
+ {
+  "origin": "tex",
   "authors_text": "Kerr, G.H., Amegah, K., Chen, L., Crooks, J.L., Shindell, D., Akritidis, D., Vohra, K., Anenberg, S.C., Carlsten, C., Lacey, F., Kim, S.-Y., Lin, J., Nawaz, M.O., Pant, P., \u0001Pozzer, A.,\u0002 et al.",
   "title": "Tropospheric Ozone Assessment Report II: Changing health impacts of global ozone exposure",
   "source": "Phil. Trans. of the Royal Society A, 38, 2332, 20250268",
